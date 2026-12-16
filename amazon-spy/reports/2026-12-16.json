@@ -1,9 +1,1632 @@
 {
   "belleza": [],
   "viaje": [],
-  "hogar": [],
-  "mascotas": [],
-  "fitness": [],
+  "hogar": [
+    {
+      "rank": 1,
+      "asin": "B0HM9MSSL1",
+      "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 16 oz, Black | Stainless Steel self Heating Black Mug, Dishwash",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61i6TMKkRoL._AC_UL300_SR300,200_.jpg",
+      "price": "$99.99",
+      "rating": 4.2,
+      "reviews": 274,
+      "url": "https://www.amazon.com/Ember-Temperature-Stainless-Dishwasher-Included/dp/B0HM9MSSL1/ref=zg_bsnr_g_home-garden_d_sccl_1/145-9598728-6939958",
+      "monthly_sales_est": 6000,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Producto muy validado con ~6,000 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 2,
+      "asin": "B0DHCTWWRG",
+      "title": "Hat Organizer for Baseball Cap 2Pack, Hold up to 20 Hat Adhensive for Wall | Hat Rack Hanger Display for Door Closet, Ca",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71-bK22F-9L._AC_UL300_SR300,200_.jpg",
+      "price": "$12.99",
+      "rating": 4.1,
+      "reviews": 5492,
+      "url": "https://www.amazon.com/Organizer-Baseball-Adhesive-Multilayer-Mounting/dp/B0DHCTWWRG/ref=zg_bsnr_g_home-garden_d_sccl_2/145-9598728-6939958",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (5,492 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 3,
+      "asin": "B0HTVC2H1B",
+      "title": "Heated Shawl Wraps for Women, Portable USB Heated Blanket Shawl with 3 Heat Settings & Fast Heating, Cordless Ceated Bla",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81Ue+U24TbL._AC_UL300_SR300,200_.jpg",
+      "price": "$49.97",
+      "rating": 5.0,
+      "reviews": 3,
+      "url": "https://www.amazon.com/Portable-Blanket-Settings-Heating-Cordless/dp/B0HTVC2H1B/ref=zg_bsnr_g_home-garden_d_sccl_3/145-9598728-6939958",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 4,
+      "asin": "B0HV7RSGS6",
+      "title": "Cordless Handheld Snow Blower, Portable Turbo Jet Blower for Snow Removal | Rechargeable High-Speed Turbine Air Blower w",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71qcmfVcr3L._AC_UL300_SR300,200_.jpg",
+      "price": "$45.99",
+      "rating": 5.0,
+      "reviews": 3,
+      "url": "https://www.amazon.com/Snow-Blower-Rechargeable-High-Speed-Windshields/dp/B0HV7RSGS6/ref=zg_bsnr_g_home-garden_d_sccl_4/145-9598728-6939958",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 5,
+      "asin": "B0HMH9VL8G",
+      "title": "Heated Blanket Throw, Gray Electric Blanket with Preheat | 10 heat settings, fast heating up to 122°F, LCD controller, 1",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71UeWx4wPLL._AC_UL300_SR300,200_.jpg",
+      "price": "$28.49",
+      "rating": 4.4,
+      "reviews": 217,
+      "url": "https://www.amazon.com/Blanket-Electric-settings-controller-washable/dp/B0HMH9VL8G/ref=zg_bsnr_g_home-garden_d_sccl_5/145-9598728-6939958",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 6,
+      "asin": "B0FRPDXJYC",
+      "title": "Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61dzZjmZ8LL._AC_UL300_SR300,200_.jpg",
+      "price": "$99.99",
+      "rating": 4.1,
+      "reviews": 432,
+      "url": "https://www.amazon.com/Introducing-Echo-Time-the-smart-clock-with-Alexa-that-keeps-your-day-on-track/dp/B0FRPDXJYC/ref=zg_bsnr_g_home-garden_d_sccl_6/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 82,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 7,
+      "asin": "B0HF8139SZ",
+      "title": "Qaimish Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | Dimmable Wax Melt Warmer with 2 Bulbs, Fall",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71giQTWHkzL._AC_UL300_SR300,200_.jpg",
+      "price": "$18.48",
+      "rating": 4.8,
+      "reviews": 308,
+      "url": "https://www.amazon.com/Qaimish-Birthday-Dimmable-Halloween-Decorations/dp/B0HF8139SZ/ref=zg_bsnr_g_home-garden_d_sccl_7/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 8,
+      "asin": "B0HGTMX8ZF",
+      "title": "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy | Double-Wall Vacuum Insulated, 100% Leakproof Stron",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61hDLxafHNL._AC_UL300_SR300,200_.jpg",
+      "price": "$40.00",
+      "rating": 4.7,
+      "reviews": 78,
+      "url": "https://www.amazon.com/YETI-Double-Wall-Stronghold-Compatible-Dishwasher/dp/B0HGTMX8ZF/ref=zg_bsnr_g_home-garden_d_sccl_8/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 99,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 9,
+      "asin": "B0HQ761T1X",
+      "title": "650ml Insulated Food Jar with Handle, Stainless Steel Thermal Lunch Container for Hot and Cold Food, Leak Resistant Port",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71qJ9R6i2HL._AC_UL300_SR300,200_.jpg",
+      "price": "$3.80",
+      "rating": 4.1,
+      "reviews": 63,
+      "url": "https://www.amazon.com/Insulated-Stainless-Container-Resistant-Portable/dp/B0HQ761T1X/ref=zg_bsnr_g_home-garden_d_sccl_9/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 89,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 10,
+      "asin": "B0H81WQBHR",
+      "title": "BugMD Vamoose! Pro Mouse and Rat Repellent Pouches, Mineral Pumice | No Corn or Grain Fill, Nothing for Mice to Eat - Ro",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81v7KuCG3YL._AC_UL300_SR300,200_.jpg",
+      "price": "$29.99",
+      "rating": 3.9,
+      "reviews": 5307,
+      "url": "https://www.amazon.com/BugMD-Vamoose-Repellent-Pouches-Mineral/dp/B0H81WQBHR/ref=zg_bsnr_g_home-garden_d_sccl_10/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 92,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (5,307 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 11,
+      "asin": "B0HK7FHJSY",
+      "title": "Bemaytar Personalized Christmas Ornaments with Photo & Text, Xmas Gifts | Made in USA, personalized ornaments, Custom Or",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71TiE+GIokL._AC_UL300_SR300,200_.jpg",
+      "price": "$2.87",
+      "rating": 4.3,
+      "reviews": 2094,
+      "url": "https://www.amazon.com/Personalized-Christmas-Ornaments-personalized-ornaments/dp/B0HK7FHJSY/ref=zg_bsnr_g_home-garden_d_sccl_11/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 80,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (2,094 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 12,
+      "asin": "B0HQ168DXP",
+      "title": "Stargo Star Tree Topper, 8 Inch Gold Glitter 3D Christmas Tree Topper in Gift Box, Deluxe Glittered Xmas Star Decoration",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81aKOHJcR0L._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.4,
+      "reviews": 55,
+      "url": "https://www.amazon.com/Glitter-Christmas-Glittered-Decoration-Holiday/dp/B0HQ168DXP/ref=zg_bsnr_g_home-garden_d_sccl_12/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 89,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 13,
+      "asin": "B0HLZFRS23",
+      "title": "Christmas Ornament 2026, Dumpling Christmas Ornaments, Merry Squishmas | for sons, Daughters, Nieces, Nephews and Cute C",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71o+nSO5AML._AC_UL300_SR300,200_.jpg",
+      "price": "$7.95",
+      "rating": 3.3,
+      "reviews": 32,
+      "url": "https://www.amazon.com/Christmas-Ornaments-Squishmas-Daughters-Character/dp/B0HLZFRS23/ref=zg_bsnr_g_home-garden_d_sccl_13/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 14,
+      "asin": "B0GYDCV3DM",
+      "title": "Meatmeet Wireless Meat Thermometer Bluetooth, 6-Sensor, ±1°F Accuracy | Replaceable AAA Batteries, AI Guidance, Magnetic",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61oj1PK2+mL._AC_UL300_SR300,200_.jpg",
+      "price": "$29.98",
+      "rating": 4.7,
+      "reviews": 207,
+      "url": "https://www.amazon.com/Meatmeet-Thermometer-Bluetooth-Replaceable-Ultra-Thin/dp/B0GYDCV3DM/ref=zg_bsnr_g_home-garden_d_sccl_14/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 15,
+      "asin": "B0HGP3PHNQ",
+      "title": "Bears Gifts for Women / Men - Smells like a Bears Win Candle, USA Made | Inspired by Scent of Bears - Bergamot, Spices &",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/810UR5XY5TL._AC_UL300_SR300,200_.jpg",
+      "price": "$24.49",
+      "rating": 4.6,
+      "reviews": 72,
+      "url": "https://www.amazon.com/Bears-Gifts-Women-Men-Cedarwood/dp/B0HGP3PHNQ/ref=zg_bsnr_g_home-garden_d_sccl_15/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 16,
+      "asin": "B0HN1SY6V8",
+      "title": "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heated Throw Warms Fast; 5 Le",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71ytXkvTcuL._AC_UL300_SR300,200_.jpg",
+      "price": "$26.99",
+      "rating": 4.6,
+      "reviews": 151,
+      "url": "https://www.amazon.com/Heating-Electric-Blanket-Certified-Washable/dp/B0HN1SY6V8/ref=zg_bsnr_g_home-garden_d_sccl_16/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 98,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 17,
+      "asin": "B0HT5S8VWD",
+      "title": "GAOMON 6ft Prelit Pencil Christmas Tree, 100 Warm White LEDs, 578 Tips | Snowy Pine Cones & Mixed Branches, 8 Warm White",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81CYriGl-tL._AC_UL300_SR300,200_.jpg",
+      "price": "$40.99",
+      "rating": 4.2,
+      "reviews": 126,
+      "url": "https://www.amazon.com/GAOMON-6ft-Christmas-Apartments-Entryways/dp/B0HT5S8VWD/ref=zg_bsnr_g_home-garden_d_sccl_17/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 92,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 18,
+      "asin": "B0HVBP8CHB",
+      "title": "2027 Heated Shawl Wraps for Women,Portable USB Wearable Heated Blanket | 3 Heat Settings, One-Button Control and Zip-Fro",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71f9MdWWnrL._AC_UL300_SR300,200_.jpg",
+      "price": "$49.99",
+      "rating": 5.0,
+      "reviews": 2,
+      "url": "https://www.amazon.com/Portable-Wearable-Settings-One-Button-Zip-Front/dp/B0HVBP8CHB/ref=zg_bsnr_g_home-garden_d_sccl_18/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 19,
+      "asin": "B0H7641XJD",
+      "title": "SHEHIM Christmas Nativity Ornament Holy Family Birch Bark Resin Wooden 4'' | Rustic Religious Christian Ornament Christm",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71NDdvvIFpL._AC_UL300_SR300,200_.jpg",
+      "price": "$7.99",
+      "rating": 4.6,
+      "reviews": 204,
+      "url": "https://www.amazon.com/SHEHIM-Christmas-Religious-Christian-Decorations/dp/B0H7641XJD/ref=zg_bsnr_g_home-garden_d_sccl_19/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 86,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 20,
+      "asin": "B0H1CH13ZX",
+      "title": "Bedsure Fluffy Fuzzy Faux Fur Cream Throw Blanket for Couch, Furry Christmas Cozy Gifts for Women, Ultra Plush Thick War",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/811g-YoJo5L._AC_UL300_SR300,200_.jpg",
+      "price": "$49.99",
+      "rating": 4.8,
+      "reviews": 77,
+      "url": "https://www.amazon.com/Bedsure-Faux-Blanket-Wave-Luxury/dp/B0H1CH13ZX/ref=zg_bsnr_g_home-garden_d_sccl_20/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 21,
+      "asin": "B0HF7NPDJ7",
+      "title": "Bird Feeder Camera No Subscription - Free AI Forever for 11,000+ Species | 2K HD Auto-Capture Bird Video, Solar-Powered ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/819ruj09i1L._AC_UL300_SR300,200_.jpg",
+      "price": "$69.99",
+      "rating": 4.5,
+      "reviews": 81,
+      "url": "https://www.amazon.com/Bird-Feeder-Camera-Subscription-Built/dp/B0HF7NPDJ7/ref=zg_bsnr_g_home-garden_d_sccl_21/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio elevado ($70). Segmento premium — mercado más reducido pero con mayor margen. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 22,
+      "asin": "B0H6FMF8BH",
+      "title": "Personalized Christmas Stockings with Letters A, Monogram Knitted Stockings | 8.2\" Xmas Red Knitted with White Cuff Embr",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61-OWGcRrtL._AC_UL300_SR300,200_.jpg",
+      "price": "$4.49",
+      "rating": 3.7,
+      "reviews": 68,
+      "url": "https://www.amazon.com/Personalized-Christmas-Stockings-Embroidered-Decorations/dp/B0H6FMF8BH/ref=zg_bsnr_g_home-garden_d_sccl_22/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 23,
+      "asin": "B0HKMQBFWY",
+      "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Incl",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/716pN15Zb4L._AC_UL300_SR300,200_.jpg",
+      "price": "$12.99",
+      "rating": 4.5,
+      "reviews": 2357,
+      "url": "https://www.amazon.com/Stapava-Silverware-Food-Grade-Dishwasher-Restaurant/dp/B0HKMQBFWY/ref=zg_bsnr_g_home-garden_d_sccl_23/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 80,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (2,357 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 24,
+      "asin": "B0HJ9WCQWT",
+      "title": "STANLEY Reserve Wine Tumbler with Lid, 11 oz, Shadow Green Night Sky | Insulated Stainless Steel Travel Cup | Stackable ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61xFbjltGFL._AC_UL300_SR300,200_.jpg",
+      "price": "$18.00",
+      "rating": 4.6,
+      "reviews": 544,
+      "url": "https://www.amazon.com/STANLEY-Insulated-Stainless-Stackable-Silicone/dp/B0HJ9WCQWT/ref=zg_bsnr_g_home-garden_d_sccl_24/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 25,
+      "asin": "B0HMP24LPQ",
+      "title": "Christmas Ornament 2026, Dumpling Christmas Ornament for Kid,Boy,Girl,Teen | Dumplings Squishy, Squishy Ornament, Acylic",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71tbBJTnhdL._AC_UL300_SR300,200_.jpg",
+      "price": "$5.99",
+      "rating": 3.8,
+      "reviews": 98,
+      "url": "https://www.amazon.com/Christmas-Ornament-Dumplings-Squishy-Ornaments/dp/B0HMP24LPQ/ref=zg_bsnr_g_home-garden_d_sccl_25/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 87,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 26,
+      "asin": "B0HJBHVX1C",
+      "title": "STANLEY District Pulse Mug, 16 oz, Rouge Plaid | Attached Leakproof Covered Lid with Push Button to Open | Insulated Sta",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/612lHmeZi4L._AC_UL300_SR300,200_.jpg",
+      "price": "$18.00",
+      "rating": 4.0,
+      "reviews": 59,
+      "url": "https://www.amazon.com/STANLEY-Leakproof-Insulated-Stainless-Compatible/dp/B0HJBHVX1C/ref=zg_bsnr_g_home-garden_d_sccl_26/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 99,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 27,
+      "asin": "B0HLDTP82H",
+      "title": "DUMOS 64\"x21\" Arched Full Length Mirror with Stand, Full Body Floor Mirror | Shatterproof Tempered Glass, Modern Aluminu",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81T3frtfc3L._AC_UL300_SR300,200_.jpg",
+      "price": "$48.95",
+      "rating": 4.7,
+      "reviews": 588,
+      "url": "https://www.amazon.com/DUMOS-Shatterproof-Tempered-Aluminum-Standing/dp/B0HLDTP82H/ref=zg_bsnr_g_home-garden_d_sccl_27/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 91,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 28,
+      "asin": "B0FG8CVDYQ",
+      "title": "Fluffy Bean Bag Chair for Kids, 2.5FT Round Memory Foam Filled Bean Bag for Teens & Kids, Ultra Soft Faux Fur Fabric Bea",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71nlHV7jf0L._AC_UL300_SR300,200_.jpg",
+      "price": "$45.99",
+      "rating": 4.3,
+      "reviews": 1171,
+      "url": "https://www.amazon.com/Fluffy-Memory-Playroom-Bedroom-Lavender/dp/B0FG8CVDYQ/ref=zg_bsnr_g_home-garden_d_sccl_28/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 89,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 29,
+      "asin": "B0HL8K94MP",
+      "title": "Babys First Christmas Ornament 2026 Boy Girl - Baby's First Christmas Frame | Wooden, 3.5x3.5 Inches, Baby's First Chris",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81QnOUPYFML._AC_UL300_SR300,200_.jpg",
+      "price": "$12.95",
+      "rating": 4.1,
+      "reviews": 88,
+      "url": "https://www.amazon.com/Babys-First-Christmas-Ornament-2026/dp/B0HL8K94MP/ref=zg_bsnr_g_home-garden_d_sccl_29/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 87,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    },
+    {
+      "rank": 30,
+      "asin": "B0HKX1PZKB",
+      "title": "YORWEN 14 In Queen Bed Frame, Metal Platform Bed 15-Minute Solo Setup | 1560 lbs capacity ,11 points support ,Design For",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61ygIOiQ1lL._AC_UL300_SR300,200_.jpg",
+      "price": "$49.99",
+      "rating": 4.7,
+      "reviews": 14681,
+      "url": "https://www.amazon.com/YORWEN-Platform-15-Minute-12-4-Inch-Disassemble/dp/B0HKX1PZKB/ref=zg_bsnr_g_home-garden_d_sccl_30/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 88,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Apartamentos compactos en PtyCity. Antes/después viral en redes.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (14,681 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Tendencias de organización del hogar son virales en TikTok Panamá — el contenido 'antes y después' convierte muy bien."
+      }
+    }
+  ],
+  "mascotas": [
+    {
+      "rank": 1,
+      "asin": "B0HSVKRRS4",
+      "title": "Vcgalu Magic Ball, Pop Up Ball, Flying Saucer Ball for Cats & Dogs, Blue | Dual Form Freely Switchable Magic Metaball Fl",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/714doEBzLML._AC_UL300_SR300,200_.jpg",
+      "price": "$12.96",
+      "rating": 2.1,
+      "reviews": 7,
+      "url": "https://www.amazon.com/Vcgalu-Flying-Saucer-Switchable-Metaball/dp/B0HSVKRRS4/ref=zg_bsnr_g_pet-supplies_d_sccl_1/145-9598728-6939958",
+      "monthly_sales_est": 6000,
+      "panama": {
+        "score": 86,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Producto muy validado con ~6,000 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 2,
+      "asin": "B0HT515BYV",
+      "title": "2027 Upgrade Pop up Ball, Magic Ball, Magic Bouncing Ball，Blue | Pop Up Dog Ball, Dual Form Interactive Magic Ball Toy w",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/612Gs3fOTzL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.98",
+      "rating": 2.4,
+      "reviews": 8,
+      "url": "https://www.amazon.com/Pop-Ball-Up-Dog-Interactive/dp/B0HT515BYV/ref=zg_bsnr_g_pet-supplies_d_sccl_2/145-9598728-6939958",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 98,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 3,
+      "asin": "B0HKFV3XRF",
+      "title": "Automatic Litter Box, Self Cleaning, Low Entry Step, Open Top | Self Cleaning Cat Litter Box with 7 Pairs of Infrared Se",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61siYHV51vL._AC_UL300_SR300,200_.jpg",
+      "price": "$99.97",
+      "rating": 4.6,
+      "reviews": 384,
+      "url": "https://www.amazon.com/Automatic-Cleaning-Infrared-Sensors-Three-Button/dp/B0HKFV3XRF/ref=zg_bsnr_g_pet-supplies_d_sccl_3/145-9598728-6939958",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 4,
+      "asin": "B0HDGHM1QS",
+      "title": "TRURANCH Stocking Stuffer for Dogs 12\" Candy Cane Dog Bone Collagen Chew,1c | Christmas dog treat in a 12in candy cane. ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71NU5fzvd8L._AC_UL300_SR300,200_.jpg",
+      "price": "$8.54",
+      "rating": 4.5,
+      "reviews": 296,
+      "url": "https://www.amazon.com/TRURANCH-Stocking-Collagen-Christmas-collagen/dp/B0HDGHM1QS/ref=zg_bsnr_g_pet-supplies_d_sccl_4/145-9598728-6939958",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 89,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 5,
+      "asin": "B0G7LPJC7G",
+      "title": "Amazon Alexa Photo Frame (all-new), 10.1\" digital picture frame, anti-glare display, Gift it with a personal voice note,",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71LkxCuwheL._AC_UL300_SR300,200_.jpg",
+      "price": "$114.99",
+      "rating": 4.3,
+      "reviews": 131,
+      "url": "https://www.amazon.com/Introducing-Alexa-Photo-Frame-with-AI-memory-curation-powered-by-Amazon-Photos-to-beautifully-display-your-best-memories/dp/B0G7LPJC7G/ref=zg_bsnr_g_pet-supplies_d_sccl_5/145-9598728-6939958",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($115). Segmento premium — mercado más reducido pero con mayor margen. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 6,
+      "asin": "B0HQP2VLRZ",
+      "title": "Interactive Dog Ball, Auto-Rotating & Bouncing Toy for Small & Medium Dogs | Dog Toy Balls with a Durable Bite-Resistant",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71XTJ9ICj+L._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 2.7,
+      "reviews": 26,
+      "url": "https://www.amazon.com/Interactive-Auto-Rotating-Bouncing-Bite-Resistant-Activation/dp/B0HQP2VLRZ/ref=zg_bsnr_g_pet-supplies_d_sccl_6/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 7,
+      "asin": "B08WHBRJ9B",
+      "title": "Milk-Bone Holiday Dog Biscuits, 24 oz Collectible Holiday Tin",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/815vwdlp1DL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.97",
+      "rating": 4.7,
+      "reviews": 1268,
+      "url": "https://www.amazon.com/Milk-Bone-Holiday-Treats-Biscuits-Reusable/dp/B08WHBRJ9B/ref=zg_bsnr_g_pet-supplies_d_sccl_7/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 8,
+      "asin": "B0HQQ746Q2",
+      "title": "Three Dog Bakery Jolly Holidog Cookies - Crunchy Dog Treats - 10 oz Box | Gingerbread Flavored Treats for Dogs - Holiday",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61cB6-2jD9L._AC_UL300_SR300,200_.jpg",
+      "price": "$7.99",
+      "rating": 3.3,
+      "reviews": 3,
+      "url": "https://www.amazon.com/Three-Dog-Bakery-Holidog-Cookies/dp/B0HQQ746Q2/ref=zg_bsnr_g_pet-supplies_d_sccl_8/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 9,
+      "asin": "B0HTZHP1VY",
+      "title": "Tobaisaa 2027 New Dog Pop Up Ball Toy - Bounce Ball for Dogs & Cat,Transforming Fetch Ball with 6 LED Lights, Step-Resis",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71ll8MdCOML._AC_UL300_SR300,200_.jpg",
+      "price": "$18.99",
+      "rating": 5.0,
+      "reviews": 10,
+      "url": "https://www.amazon.com/Tobaisaa-2027-Ball-Step-Resistant-Decompression/dp/B0HTZHP1VY/ref=zg_bsnr_g_pet-supplies_d_sccl_9/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 10,
+      "asin": "B0HT41BDX1",
+      "title": "Self moving dog toy interactive jumping plush squirrel ball for pets | Unpredictable Bouncing Motion; redirects Destruct",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71AHuWgq1yL._AC_UL300_SR300,200_.jpg",
+      "price": "$22.99",
+      "rating": 5.0,
+      "reviews": 5,
+      "url": "https://www.amazon.com/interactive-Unpredictable-redirects-Destructive-Removable/dp/B0HT41BDX1/ref=zg_bsnr_g_pet-supplies_d_sccl_10/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 11,
+      "asin": "B0HKFT248R",
+      "title": "DUMOS 44 Inch Small Cat Tree for Cats, Cute Cats Tower with Scratching Post | Cat Tree with Hammock, Pet Condo for Indoo",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71CcXL+hsfL._AC_UL300_SR300,200_.jpg",
+      "price": "$33.84",
+      "rating": 4.4,
+      "reviews": 1365,
+      "url": "https://www.amazon.com/DUMOS-Scratching-Hammock-Indoor-Kittens/dp/B0HKFT248R/ref=zg_bsnr_g_pet-supplies_d_sccl_11/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 12,
+      "asin": "B0HQG2GJNY",
+      "title": "Panther Vision POWERPAW Heated Dog Leash, Rechargeable, IP67, 6 ft, Black | 4 Heat Settings, up to 7 hrs of Warmth, USB-",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71KJwIXFzCL._AC_UL300_SR300,200_.jpg",
+      "price": "$39.99",
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.amazon.com/Panther-Vision-POWERPAW-Rechargeable-Tangle-Free/dp/B0HQG2GJNY/ref=zg_bsnr_g_pet-supplies_d_sccl_12/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 13,
+      "asin": "B0HFJCCHSQ",
+      "title": "Cat Water Fountain Stainless Steel & Silicone Pet Feeding Mat Set, 2.5L 85oz by BPA-Free SUS304, 6-Layer Filter Cat Foun",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71jJiXTH1rL._AC_UL300_SR300,200_.jpg",
+      "price": "$29.99",
+      "rating": 4.9,
+      "reviews": 25,
+      "url": "https://www.amazon.com/Fountain-Stainless-Silicone-BPA-Free-Drinking/dp/B0HFJCCHSQ/ref=zg_bsnr_g_pet-supplies_d_sccl_13/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 14,
+      "asin": "B0HSMNZ1K4",
+      "title": "Cheerble Smart Interactive Dog Toy, Wicked Ball AIR, E-TPU Material (Blue) | Automatic Moving, Bouncing, and Rotating, I",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/7102yH7FuuL._AC_UL300_SR300,200_.jpg",
+      "price": "$34.99",
+      "rating": 4.0,
+      "reviews": 168,
+      "url": "https://www.amazon.com/Cheerble-Interactive-Material-Automatic-Waterproof/dp/B0HSMNZ1K4/ref=zg_bsnr_g_pet-supplies_d_sccl_14/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 96,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 15,
+      "asin": "B0HSY61ZNK",
+      "title": "Pop Up Ball Magic Bouncing Toy for Kids & Pets, Fun Dual-Form 6 LED Saucer | Magic Ball, Parent-Child Interactive Shape-",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81FglwxnbCL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.99",
+      "rating": 1.7,
+      "reviews": 4,
+      "url": "https://www.amazon.com/Aokid-Bouncing-Dual-Form-Shape-Shifting-Interactive/dp/B0HSY61ZNK/ref=zg_bsnr_g_pet-supplies_d_sccl_15/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 16,
+      "asin": "B0HT4QFYLX",
+      "title": "Magic Bouncing Ball 2027 Pop Up Dog Ball Magic Ball Pop Balls with 6 Lights | Dual-Mode Switching Magic Flying Saucer Pa",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61DIL5y+n4L._AC_UL300_SR300,200_.jpg",
+      "price": "$18.99",
+      "rating": 3.0,
+      "reviews": 5,
+      "url": "https://www.amazon.com/Bouncing-Dual-Mode-Switching-Parent-Child-Interactive/dp/B0HT4QFYLX/ref=zg_bsnr_g_pet-supplies_d_sccl_16/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 17,
+      "asin": "B0HV2VPD1Q",
+      "title": "Tralimoe 2027 Magic Ball, Pop up Ball, Magic Bouncing Ball | Pop Up Dog Ball, Dual Form Interactive Magic Ball Toy with ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61HiIyJleOL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.97",
+      "rating": 0.0,
+      "reviews": 0,
+      "url": "https://www.amazon.com/Tralimoe-Ball-Pop-Dog-Interactive/dp/B0HV2VPD1Q/ref=zg_bsnr_g_pet-supplies_d_sccl_17/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 81,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 18,
+      "asin": "B0HTPMRMD9",
+      "title": "2027 New Indestructible Dog Toys For Aggressive Chewers, Dog Squeak Toys | Interactive Dog Squeak Chew Toys for Small Me",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81DNJI3oDrL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.0,
+      "reviews": 5,
+      "url": "https://www.amazon.com/Indestructible-Aggressive-Interactive-Reinforced-Teething/dp/B0HTPMRMD9/ref=zg_bsnr_g_pet-supplies_d_sccl_18/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 19,
+      "asin": "B0H4V5B2GT",
+      "title": "Topfree 24 Rolls 360 Dog Poop Bags,Leak-Proof Thick Dog Poo Bags | 9\" x 13\" ,Leak-Proof,Extra Thick & Easy-Tear Dog Wast",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81qa2hEotaL._AC_UL300_SR300,200_.jpg",
+      "price": "$8.99",
+      "rating": 4.7,
+      "reviews": 698,
+      "url": "https://www.amazon.com/Topfree-Dog-Poop-Leak-Proof-Lavender-Scented/dp/B0H4V5B2GT/ref=zg_bsnr_g_pet-supplies_d_sccl_19/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 81,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 20,
+      "asin": "B0HT26PV59",
+      "title": "3 Pack Catnip Balls for Cats Wall, Edible Catnip Toys for Cats Lick (Green) | Safe Healthy Kitten Chew Toys, Teeth Clean",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71fjOOXnebL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.7,
+      "reviews": 77,
+      "url": "https://www.amazon.com/Catnip-Edible-Healthy-Kitten-Cleaning/dp/B0HT26PV59/ref=zg_bsnr_g_pet-supplies_d_sccl_20/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 87,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 21,
+      "asin": "B0HSRTZF8R",
+      "title": "Interactive Cat Toy for Indoor Cats, USB Rechargeable, 5 Patterns, 3 Modes | Red Light Chase Play, Purple Light for pet ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71mihGnZccL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 0.0,
+      "reviews": 0,
+      "url": "https://www.amazon.com/Interactive-Rechargeable-Patterns-Detection-Boredom/dp/B0HSRTZF8R/ref=zg_bsnr_g_pet-supplies_d_sccl_21/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 81,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 22,
+      "asin": "B0HSR4KGLW",
+      "title": "Interactive Pet Projector Toy for Dogs and Cats, USB Powered Floor Light | Paw-Shaped Indoor Pet Entertainment with Sele",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71xcLk1aTVL._AC_UL300_SR300,200_.jpg",
+      "price": "$35.99",
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.amazon.com/Interactive-Paw-Shaped-Entertainment-Selectable-Projection/dp/B0HSR4KGLW/ref=zg_bsnr_g_pet-supplies_d_sccl_22/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 23,
+      "asin": "B0HSY9RL67",
+      "title": "2-in-1 Dog Fetch Toy, Pop-Up Ball and Flying Disc with 6 LED Lights-Red | Dual Form Free Switching-Flying Saucer & Magic",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71VWke8pyyL._AC_UL300_SR300,200_.jpg",
+      "price": "$12.99",
+      "rating": 3.1,
+      "reviews": 8,
+      "url": "https://www.amazon.com/Lights-Red-Switching-Flying-Bouncing-Parent-Child-Interaction/dp/B0HSY9RL67/ref=zg_bsnr_g_pet-supplies_d_sccl_23/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 81,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 24,
+      "asin": "B0HJB5F8WT",
+      "title": "Pet Honesty Dog Glucosamine Hip & Joint Supplement, 90ct Chews | Vet Backed Dog Hip and Joint Supplement, with Peanut Bu",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81UBRX4uMbL._AC_UL300_SR300,200_.jpg",
+      "price": "$27.99",
+      "rating": 4.4,
+      "reviews": 12646,
+      "url": "https://www.amazon.com/Pet-Honesty-Glucosamine-Supplement-glucosamine/dp/B0HJB5F8WT/ref=zg_bsnr_g_pet-supplies_d_sccl_24/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 88,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (12,646 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 25,
+      "asin": "B0HTZS3XB6",
+      "title": "Interactive Squirrel Dog Toy, Self-Moving & Rolling, USB-C Rechargeable | Rolling Squirrel Dog Toy, Moving Squirrel Dog ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71KAJbekzXL._AC_UL300_SR300,200_.jpg",
+      "price": "$17.99",
+      "rating": 0.0,
+      "reviews": 0,
+      "url": "https://www.amazon.com/Interactive-Squirrel-Self-Moving-Rechargeable-Bouncing/dp/B0HTZS3XB6/ref=zg_bsnr_g_pet-supplies_d_sccl_25/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 26,
+      "asin": "B0HTVSKXYG",
+      "title": "Interactive Pet Projector Toy for Dogs & Cats, USB Powered Floor Light | Adorable cat-Shaped pet Projector, Multi-Patter",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71Av1oxhEDL._AC_UL300_SR300,200_.jpg",
+      "price": "$21.99",
+      "rating": 0.0,
+      "reviews": 0,
+      "url": "https://www.amazon.com/Interactive-Projector-cat-Shaped-Multi-Pattern-Projection/dp/B0HTVSKXYG/ref=zg_bsnr_g_pet-supplies_d_sccl_26/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 27,
+      "asin": "B0HSLX9ND7",
+      "title": "1PCS Interactive Pet Projector Toy for Dogs Cats, USB-Powered Floor Light | Pet Paw-Shaped Design with Floor Animal Patt",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81QDSkQKbDL._AC_UL300_SR300,200_.jpg",
+      "price": "$16.99",
+      "rating": 2.2,
+      "reviews": 4,
+      "url": "https://www.amazon.com/Interactive-Pet-Projector-Toy-USB-Powered/dp/B0HSLX9ND7/ref=zg_bsnr_g_pet-supplies_d_sccl_27/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 28,
+      "asin": "B0HLKMK8HR",
+      "title": "Interactive Dog Ball Toy[Newly Upgraded], 3 Modes, Sound & Vibration, USB-C",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81Jfu5XGz4L._AC_UL300_SR300,200_.jpg",
+      "price": "$25.78",
+      "rating": 3.7,
+      "reviews": 97,
+      "url": "https://www.amazon.com/Interactive-Newly-Upgraded-Modes-Vibration/dp/B0HLKMK8HR/ref=zg_bsnr_g_pet-supplies_d_sccl_28/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 29,
+      "asin": "B0HPT7LHWQ",
+      "title": "Smart Bark Collar for Large Medium Small Dogs, Rechargeable No-Bark Collar, Stop Barking Collar, 2026 Upgraded Dog Bark ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81PlzX0hRgL._AC_UL300_SR300,200_.jpg",
+      "price": "$25.98",
+      "rating": 4.6,
+      "reviews": 46,
+      "url": "https://www.amazon.com/Rechargeable-No-Bark-Barking-Upgraded-Sensitivity/dp/B0HPT7LHWQ/ref=zg_bsnr_g_pet-supplies_d_sccl_29/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 99,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    },
+    {
+      "rank": 30,
+      "asin": "B0HNSFWF2G",
+      "title": "Topical Flea and Tick for Cats & Kittens Over 1.5 lbs, Waterproof, Monthly At-Home Cat Care for Cats 8 Weeks or Older, 6",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/813M3aKjKBL._AC_UL300_SR300,200_.jpg",
+      "price": "$23.39",
+      "rating": 4.6,
+      "reviews": 46,
+      "url": "https://www.amazon.com/Topical-Kittens-Waterproof-Monthly-At-Home/dp/B0HNSFWF2G/ref=zg_bsnr_g_pet-supplies_d_sccl_30/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 99,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Mercado emocional: los dueños no escatiman. Recompra alta.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. El mercado de mascotas en Panamá crece aceleradamente. Los dueños panameños no escatiman en gastos para sus animales."
+      }
+    }
+  ],
+  "fitness": [
+    {
+      "rank": 1,
+      "asin": "B0D6RRQCYT",
+      "title": "Niorasen Merino Wool Socks for Men & Women, Thermal Winter Crew Warm Socks | seamless toe and cushioned comfort, ideal f",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81B6mfzjv1L._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.4,
+      "reviews": 3972,
+      "url": "https://www.amazon.com/Niorasen-Merino-Hiking-Thermal-Seamless/dp/B0D6RRQCYT/ref=zg_bsnr_g_sporting-goods_d_sccl_1/145-9598728-6939958",
+      "monthly_sales_est": 6000,
+      "panama": {
+        "score": 80,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~6,000 ventas/mes en Amazon USA. Producto muy competido en USA (3,972 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 2,
+      "asin": "B0HKCHDPQR",
+      "title": "Lerat 2 Pack Hand Warmers Rechargeable, Portable Electric Hand Warmers Reusable, Portable Pocket Heater, Gifts for Men W",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61LiYKxIHEL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.6,
+      "reviews": 2048,
+      "url": "https://www.amazon.com/Lerat-Rechargeable-Portable-Electric-Accessories/dp/B0HKCHDPQR/ref=zg_bsnr_g_sporting-goods_d_sccl_2/145-9598728-6939958",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 82,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (2,048 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 3,
+      "asin": "B0H9Z71PJK",
+      "title": "NBA 2K27 - PlayStation 5",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81uApUmA8RL._AC_UL300_SR300,200_.jpg",
+      "price": "$29.97",
+      "rating": 4.8,
+      "reviews": 2,
+      "url": "https://www.amazon.com/NBA-2K27-PlayStation-5/dp/B0H9Z71PJK/ref=zg_bsnr_g_sporting-goods_d_sccl_3/145-9598728-6939958",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 4,
+      "asin": "B0HHHHG1SP",
+      "title": "Ultra Slim Rechargeable Hand Warmers with Smart Temp Control | NTC Safety Control, Up to 7H Heating, Ultra Lightweight, ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71q2f6TO8AL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.7,
+      "reviews": 479,
+      "url": "https://www.amazon.com/Rechargeable-Warmers-Lightweight-Pocket-Size-Christmas/dp/B0HHHHG1SP/ref=zg_bsnr_g_sporting-goods_d_sccl_4/145-9598728-6939958",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 88,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 5,
+      "asin": "B0H9LDZXZR",
+      "title": "Okayice Magnetic Hand Warmers Rechargeable 2 Pack, Ultra Slim Electric Handwarmers,3 Levels Smart Heating,UL Certified, ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61nrlztMHqL._AC_UL300_SR300,200_.jpg",
+      "price": "$16.99",
+      "rating": 4.5,
+      "reviews": 943,
+      "url": "https://www.amazon.com/Okayice-Rechargeable-Handwarmers-Pocket-Sized-Essentials/dp/B0H9LDZXZR/ref=zg_bsnr_g_sporting-goods_d_sccl_5/145-9598728-6939958",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 6,
+      "asin": "B0HQ1DH2V6",
+      "title": "WiiMad Boxing Reflex Ball with App Punch Counter, Reaction Ball for Hand Eye Coordination Training, Boxing Equipment wit",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71cnDDFZknL._AC_UL300_SR300,200_.jpg",
+      "price": "$23.99",
+      "rating": 4.5,
+      "reviews": 203,
+      "url": "https://www.amazon.com/WiiMad-Reaction-Coordination-Training-Equipment/dp/B0HQ1DH2V6/ref=zg_bsnr_g_sporting-goods_d_sccl_6/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 7,
+      "asin": "B0HH8RYRJQ",
+      "title": "Fbee Rechargeable Hand Warmers 2 Pack with Keychain, Gifts for Christmas | Pocket-Size Design Fits Gloves, Smart Temp Co",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61I89Vi-WpL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.7,
+      "reviews": 482,
+      "url": "https://www.amazon.com/Fbee-Rechargeable-Keychain-Handwarmers-Pocket-Size/dp/B0HH8RYRJQ/ref=zg_bsnr_g_sporting-goods_d_sccl_7/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 8,
+      "asin": "B0HH8Z14J7",
+      "title": "Rechargeable Hand Warmers with Clip-on Ring, Ergonomic Puffer Design | SafeWarm Tech,125F Max Heat, 3 Levels, Slim 0.62 ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71kJdFRmKmL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.7,
+      "reviews": 299,
+      "url": "https://www.amazon.com/Rechargeable-ultra-slim-charging-Christmas-Stocking/dp/B0HH8Z14J7/ref=zg_bsnr_g_sporting-goods_d_sccl_8/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 9,
+      "asin": "B0HHJYF7SS",
+      "title": "Owala Coke Tumbler Stainless Steel Water Bottle 24 oz Diet Coke | 2-in-1 Sip-or-Swig Lid | Splash-Resistant | Cup Holder",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61p3mm8Vs6L._AC_UL300_SR300,200_.jpg",
+      "price": "$34.99",
+      "rating": 4.9,
+      "reviews": 134,
+      "url": "https://www.amazon.com/Owala-Stainless-Splash-Resistant-Removable-Triple-Wall/dp/B0HHJYF7SS/ref=zg_bsnr_g_sporting-goods_d_sccl_9/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 10,
+      "asin": "B0HJ9YNK68",
+      "title": "STANLEY Flowstate Spring Bottle, 20 oz, Shadow Green Night Sky | Leakproof Water Bottle with Carry Strap & Flip-Top Lock",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51pEPhHGCNL._AC_UL300_SR300,200_.jpg",
+      "price": "$21.00",
+      "rating": 4.4,
+      "reviews": 1381,
+      "url": "https://www.amazon.com/STANLEY-Flowstate-Leakproof-Insulated-Stainless/dp/B0HJ9YNK68/ref=zg_bsnr_g_sporting-goods_d_sccl_10/145-9598728-6939958",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 92,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 11,
+      "asin": "B0HFZKWVWB",
+      "title": "Bearwind Electric Hand Warmers Rechargeable 2 Pack，Floral Art Design Magnetic Hand Warmers，0.1S Safe＆Fast Heating Cute P",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71thTDMX5VL._AC_UL300_SR300,200_.jpg",
+      "price": "$13.49",
+      "rating": 4.6,
+      "reviews": 363,
+      "url": "https://www.amazon.com/Bearwind-Rechargeable-Pack%EF%BC%8CFloral-Warmers%EF%BC%8C0-1S-Warmers%EF%BC%8CGifts/dp/B0HFZKWVWB/ref=zg_bsnr_g_sporting-goods_d_sccl_11/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 12,
+      "asin": "B0HS6F9NR5",
+      "title": "2026 Topps Stadium Club Football (NFL) - Factory Sealed - Value Box",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71foabFI+2L._AC_UL300_SR300,200_.jpg",
+      "price": "$24.99",
+      "rating": 0.0,
+      "reviews": 0,
+      "url": "https://www.amazon.com/2026-Topps-Stadium-Club-Football/dp/B0HS6F9NR5/ref=zg_bsnr_g_sporting-goods_d_sccl_12/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 94,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 13,
+      "asin": "B0HHJ31397",
+      "title": "MrsRose Ultra Thin Rechargeable Hand Warmers 2 Pack with Carabiner Ring | Electric Hand Warmers, NTC Safety Control, 3 H",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71vGmJRRoKL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.6,
+      "reviews": 532,
+      "url": "https://www.amazon.com/Rechargeable-Carabiner-Electric-Lightweight-Christmas/dp/B0HHJ31397/ref=zg_bsnr_g_sporting-goods_d_sccl_13/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 82,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 14,
+      "asin": "B0HP6BDJGX",
+      "title": "GLYLF Vibration Plate Exercise Machine for Full Body Lymphatic Drainage | 130 Levels Bluetooth Shake Plate with Resistan",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71HaXZPf02L._AC_UL300_SR300,200_.jpg",
+      "price": "$59.98",
+      "rating": 4.6,
+      "reviews": 2972,
+      "url": "https://www.amazon.com/GLYLF-Vibration-Lymphatic-Bluetooth-Resistance/dp/B0HP6BDJGX/ref=zg_bsnr_g_sporting-goods_d_sccl_14/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (2,972 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio elevado ($60). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 15,
+      "asin": "B0HL5SJBW7",
+      "title": "FBEE Rechargeable Hand Warmer, Ultra Thin Electric Hand Warmer with SafeWarm Temperature Control, Fast Heating Portable ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71JxX+e1qSL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.6,
+      "reviews": 320,
+      "url": "https://www.amazon.com/Rechargeable-SafeWarm-Temperature-Electric-Portable/dp/B0HL5SJBW7/ref=zg_bsnr_g_sporting-goods_d_sccl_15/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 16,
+      "asin": "B0HG23PM6N",
+      "title": "2026-27 Topps NBA Flagship Basketball - Factory Sealed - Mega Box",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/8149M0XcIfL._AC_UL300_SR300,200_.jpg",
+      "price": "$59.97",
+      "rating": 4.2,
+      "reviews": 26,
+      "url": "https://www.amazon.com/2026-27-Topps-NBA-Flagship-Basketball/dp/B0HG23PM6N/ref=zg_bsnr_g_sporting-goods_d_sccl_16/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 88,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio elevado ($60). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 17,
+      "asin": "B0HBQPB7XF",
+      "title": "Hand Warmers Rechargeable 2 Pack Electric Portable Pocket Hand Warmer Gifts | AI Smart Chip Reusable Hand-Warmer 3000mAh",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71+VyBDb5vL._AC_UL300_SR300,200_.jpg",
+      "price": "$24.99",
+      "rating": 4.5,
+      "reviews": 293,
+      "url": "https://www.amazon.com/Rechargeable-Electric-Portable-Hand-Warmer-Christmas/dp/B0HBQPB7XF/ref=zg_bsnr_g_sporting-goods_d_sccl_17/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 18,
+      "asin": "B0HJZ5FYLB",
+      "title": "Walking Pad Treadmill with 2%/16% Incline & Handle Bar, Treadmills for Home | 350 LBS Capacity, Under Desk, Compact, Fol",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61dxqb40F7L._AC_UL300_SR300,200_.jpg",
+      "price": "$99.98",
+      "rating": 4.0,
+      "reviews": 1961,
+      "url": "https://www.amazon.com/Treadmill-Treadmills-Capacity-Foldable-Brushless/dp/B0HJZ5FYLB/ref=zg_bsnr_g_sporting-goods_d_sccl_18/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 74,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 19,
+      "asin": "B0HTFJHC54",
+      "title": "Walking Pad Treadmill for Home - Under Desk Treadmills Portable Mini Compact Walk Pads for Small Spaces Office Indoor Ap",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71gosGcrfeL._AC_UL300_SR300,200_.jpg",
+      "price": "$99.99",
+      "rating": 4.8,
+      "reviews": 540,
+      "url": "https://www.amazon.com/Walking-Pad-Treadmill-Home-Lightweight/dp/B0HTFJHC54/ref=zg_bsnr_g_sporting-goods_d_sccl_19/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 76,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 20,
+      "asin": "B0HGD1Y898",
+      "title": "QPAU Inflatable Punching Bag Toys for Kids with Boxing Gloves, 66 in | Inflatable Boxing Equipment and Gift for Kids Age",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81DM9lji+JL._AC_UL300_SR300,200_.jpg",
+      "price": "$29.98",
+      "rating": 4.4,
+      "reviews": 1849,
+      "url": "https://www.amazon.com/QPAU-Inflatable-Punching-Equipment-Taekwondo/dp/B0HGD1Y898/ref=zg_bsnr_g_sporting-goods_d_sccl_20/145-9598728-6939958",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 90,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 21,
+      "asin": "B0H9RTTCHC",
+      "title": "LIEAGLE Hoverboard, All-Terrain Self-Balancing Scooter All Age Groups | 6.5\"&8.5\"Peak power 300/500W dual motors,Colorfu",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71eA2d-XZ+L._AC_UL300_SR300,200_.jpg",
+      "price": "$157.49",
+      "rating": 4.3,
+      "reviews": 603,
+      "url": "https://www.amazon.com/LIEAGLE-Hoverboard-All-Terrain-Self-Balancing-intelligent/dp/B0H9RTTCHC/ref=zg_bsnr_g_sporting-goods_d_sccl_21/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 74,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio elevado ($157). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 22,
+      "asin": "B0HHNSX9MB",
+      "title": "Vtiisamao Night Vision Goggles, 4K Night Vision Binoculars for Adults | 5000mAh Battery, 32GB TF Card & Up to 1,968 ft N",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71TOylMt5DL._AC_UL300_SR300,200_.jpg",
+      "price": "$79.98",
+      "rating": 4.8,
+      "reviews": 119,
+      "url": "https://www.amazon.com/Vtiisamao-Goggles-Binoculars-5000mAh-Wildlife/dp/B0HHNSX9MB/ref=zg_bsnr_g_sporting-goods_d_sccl_22/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 87,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($80). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 23,
+      "asin": "B0HCN931NT",
+      "title": "Walking Pad Treadmill for Home - Foldable Treadmills with Handle Bar Mini Portable Walk Pads Under Desk Small Spaces Com",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71pLXpSy1YL._AC_UL300_SR300,200_.jpg",
+      "price": "$99.99",
+      "rating": 4.5,
+      "reviews": 336,
+      "url": "https://www.amazon.com/Treadmill-Foldable-Terluxra-Portable-Treadmills/dp/B0HCN931NT/ref=zg_bsnr_g_sporting-goods_d_sccl_23/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 79,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 24,
+      "asin": "B0HMVVNL52",
+      "title": "Topps 2026 NFL Flagship Football Trading Cards, 3-Pack, 42 Total Cards",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71cW4WXfmYL._AC_UL300_SR300,200_.jpg",
+      "price": "$31.30",
+      "rating": 4.0,
+      "reviews": 6,
+      "url": "https://www.amazon.com/Topps-2026-NFL-Flagship-Football/dp/B0HMVVNL52/ref=zg_bsnr_g_sporting-goods_d_sccl_24/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 96,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 25,
+      "asin": "B0HHDQP38V",
+      "title": "OLIGHT ArkTac Ultra Tactical EDC Flashlight Rechargeable,Pocket Light Black | Green Beam, White LED, Red,UV Light, OAL 2",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71yfHercNZL._AC_UL300_SR300,200_.jpg",
+      "price": "$159.99",
+      "rating": 4.7,
+      "reviews": 139,
+      "url": "https://www.amazon.com/OLIGHT-ArkTac-Ultra-Flashlight-Rechargeable/dp/B0HHDQP38V/ref=zg_bsnr_g_sporting-goods_d_sccl_25/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 79,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($160). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 26,
+      "asin": "B0HJBPCD81",
+      "title": "Magnetic Rechargeable Hand Warmers Built-in Loop, Palm-sized, 2-Pack | Portable Electric Handwarmers, Instant Heat, Smar",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71nrCE2qGvL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.99",
+      "rating": 4.6,
+      "reviews": 299,
+      "url": "https://www.amazon.com/BringSpark-Rechargeable-Handwarmers-Auto-Stepdown-Christmas/dp/B0HJBPCD81/ref=zg_bsnr_g_sporting-goods_d_sccl_26/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 27,
+      "asin": "B0HG61DKC8",
+      "title": "Google Fitbit Edge - Activity Tracker - Black/Obsidian - Small & Large Band | Advanced fitness tracker, health coach, sl",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61p9Xvn5PJL._AC_UL300_SR300,200_.jpg",
+      "price": "MSRPClick for details",
+      "rating": 4.2,
+      "reviews": 264,
+      "url": "https://www.amazon.com/Google-Fitbit-Edge-glanceable-quick-charging/dp/B0HG61DKC8/ref=zg_bsnr_g_sporting-goods_d_sccl_27/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 81,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 28,
+      "asin": "B0HCC5CB5Z",
+      "title": "Rechargeable Hand Warmers 2 Pack, 2-in-1 Electric Pocket Handwarmer | 6000mAh, LED Display, 5-Level Fast Heating, Portab",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/814+ZfmjYUL._AC_UL300_SR300,200_.jpg",
+      "price": "$22.79",
+      "rating": 4.8,
+      "reviews": 139,
+      "url": "https://www.amazon.com/Rechargeable-Electric-Handwarmers-Portable-Stocking/dp/B0HCC5CB5Z/ref=zg_bsnr_g_sporting-goods_d_sccl_28/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 29,
+      "asin": "B0HTT5GDXF",
+      "title": "TGLLM Music Boxing Machine for Kids, Smart Bluetooth Punching Target with Gloves, Wall Mounted Boxing Toys with Rhythm L",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71XiIwxsHFL._AC_UL300_SR300,200_.jpg",
+      "price": "$37.99",
+      "rating": 4.9,
+      "reviews": 24,
+      "url": "https://www.amazon.com/Boxing-Machine-Bluetooth-Punching-Mounted/dp/B0HTT5GDXF/ref=zg_bsnr_g_sporting-goods_d_sccl_29/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 94,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 30,
+      "asin": "B0HF4WMJ8S",
+      "title": "Hand Warmers Rechargeable 2 Pack with Finger Ring, Gifts for Men Women | Pocket Size Fit Glove, 3 Levels Fast Heating, S",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71TdCbcjwKL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.6,
+      "reviews": 216,
+      "url": "https://www.amazon.com/Rechargeable-SafeWarm-Electric-Handwarmers-Stocking/dp/B0HF4WMJ8S/ref=zg_bsnr_g_sporting-goods_d_sccl_30/145-9598728-6939958",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    }
+  ],
   "bebe": [
     {
       "rank": 1,
@@ -13,7 +1636,7 @@
       "price": "$189.99",
       "rating": 4.5,
       "reviews": 2575,
-      "url": "https://www.amazon.com/Momcozy-Wellness-Full-Surface-Hands-Free-Comfortable/dp/B0H834DZPF/ref=zg_bsnr_g_baby-products_d_sccl_1/135-0253534-5189838",
+      "url": "https://www.amazon.com/Momcozy-Wellness-Full-Surface-Hands-Free-Comfortable/dp/B0H834DZPF/ref=zg_bsnr_g_baby-products_d_sccl_1/145-9598728-6939958",
       "monthly_sales_est": 6000,
       "panama": {
         "score": 71,
@@ -30,15 +1653,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/5108p8PPNuL._AC_UL300_SR300,200_.jpg",
       "price": "$39.99",
       "rating": 4.3,
-      "reviews": 5122,
-      "url": "https://www.amazon.com/Momcozy-Innovative-Capacity-Dispenser-Temperature/dp/B0CNP84VXZ/ref=zg_bsnr_g_baby-products_d_sccl_2/135-0253534-5189838",
+      "reviews": 5124,
+      "url": "https://www.amazon.com/Momcozy-Innovative-Capacity-Dispenser-Temperature/dp/B0CNP84VXZ/ref=zg_bsnr_g_baby-products_d_sccl_2/145-9598728-6939958",
       "monthly_sales_est": 3500,
       "panama": {
         "score": 81,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta natalidad. Compra emocional: el precio no es barrera para los padres.",
-        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (5,122 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé."
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (5,124 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé."
       }
     },
     {
@@ -48,8 +1671,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61sNxtgVa1L._AC_UL300_SR300,200_.jpg",
       "price": "$49.99",
       "rating": 4.2,
-      "reviews": 1910,
-      "url": "https://www.amazon.com/Momcozy-Electric-Aspirator-BreezyClearTM-Hospital-Grade/dp/B0GT4RKVK1/ref=zg_bsnr_g_baby-products_d_sccl_3/135-0253534-5189838",
+      "reviews": 1911,
+      "url": "https://www.amazon.com/Momcozy-Electric-Aspirator-BreezyClearTM-Hospital-Grade/dp/B0GT4RKVK1/ref=zg_bsnr_g_baby-products_d_sccl_3/145-9598728-6939958",
       "monthly_sales_est": 3500,
       "panama": {
         "score": 84,
@@ -66,8 +1689,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61-ur1RuYeL._AC_UL300_SR300,200_.jpg",
       "price": "$18.99",
       "rating": 4.7,
-      "reviews": 1143,
-      "url": "https://www.amazon.com/Diono-Backless-Lightweight-Portable-Washable/dp/B0HPT4NDZJ/ref=zg_bsnr_g_baby-products_d_sccl_4/135-0253534-5189838",
+      "reviews": 1144,
+      "url": "https://www.amazon.com/Diono-Backless-Lightweight-Portable-Washable/dp/B0HPT4NDZJ/ref=zg_bsnr_g_baby-products_d_sccl_4/145-9598728-6939958",
       "monthly_sales_est": 2200,
       "panama": {
         "score": 90,
@@ -83,9 +1706,9 @@
       "title": "Similac 360 Total Care Ready-to-Feed Baby Formula, 8-fl-oz Bottles, 24 pack | 5 HMO Prebiotic Blend, Infant Formula to S",
       "image": "https://images-na.ssl-images-amazon.com/images/I/71zIfbFWySL._AC_UL300_SR300,200_.jpg",
       "price": "$79.96",
-      "rating": 4.5,
-      "reviews": 45,
-      "url": "https://www.amazon.com/Similac-Formula-Prebiotic-Development-Digestive/dp/B0HPVGBHRR/ref=zg_bsnr_g_baby-products_d_sccl_5/135-0253534-5189838",
+      "rating": 4.6,
+      "reviews": 46,
+      "url": "https://www.amazon.com/Similac-Formula-Prebiotic-Development-Digestive/dp/B0HPVGBHRR/ref=zg_bsnr_g_baby-products_d_sccl_5/145-9598728-6939958",
       "monthly_sales_est": 2200,
       "panama": {
         "score": 88,
@@ -103,7 +1726,7 @@
       "price": "$7.99",
       "rating": 4.5,
       "reviews": 86,
-      "url": "https://www.amazon.com/Big-Dreams-Hypoallergenic-Dermatologist-Dispensing/dp/B0HCRX2Q2H/ref=zg_bsnr_g_baby-products_d_sccl_6/135-0253534-5189838",
+      "url": "https://www.amazon.com/Big-Dreams-Hypoallergenic-Dermatologist-Dispensing/dp/B0HCRX2Q2H/ref=zg_bsnr_g_baby-products_d_sccl_6/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 81,
@@ -120,8 +1743,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61FQJw1SrUL._AC_UL300_SR300,200_.jpg",
       "price": "$8.87",
       "rating": 4.6,
-      "reviews": 48,
-      "url": "https://www.amazon.com/Pedialyte-Electrolyte-Strawberry-electrolyte-doctor-recommended/dp/B0H37WDY8Z/ref=zg_bsnr_g_baby-products_d_sccl_7/135-0253534-5189838",
+      "reviews": 49,
+      "url": "https://www.amazon.com/Pedialyte-Electrolyte-Strawberry-electrolyte-doctor-recommended/dp/B0H37WDY8Z/ref=zg_bsnr_g_baby-products_d_sccl_7/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 81,
@@ -138,8 +1761,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61QTJiON8DL._AC_UL300_SR300,200_.jpg",
       "price": "$9.99",
       "rating": 4.8,
-      "reviews": 14,
-      "url": "https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Baseball/dp/B0HN4D29BH/ref=zg_bsnr_g_baby-products_d_sccl_8/135-0253534-5189838",
+      "reviews": 16,
+      "url": "https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Baseball/dp/B0HN4D29BH/ref=zg_bsnr_g_baby-products_d_sccl_8/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 81,
@@ -157,7 +1780,7 @@
       "price": "$79.98",
       "rating": 4.7,
       "reviews": 2100,
-      "url": "https://www.amazon.com/Cumbor-Hardware-Dual-Lock-Operation-Walk-Through/dp/B0HCY1RR17/ref=zg_bsnr_g_baby-products_d_sccl_9/135-0253534-5189838",
+      "url": "https://www.amazon.com/Cumbor-Hardware-Dual-Lock-Operation-Walk-Through/dp/B0HCY1RR17/ref=zg_bsnr_g_baby-products_d_sccl_9/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 76,
@@ -174,8 +1797,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71XOsMFjCiL._AC_UL300_SR300,200_.jpg",
       "price": "$24.99",
       "rating": 4.1,
-      "reviews": 274,
-      "url": "https://www.amazon.com/Big-Dreams-Ultra-Comfy-Protection-Hypoallergenic/dp/B0H4232TC4/ref=zg_bsnr_g_baby-products_d_sccl_10/135-0253534-5189838",
+      "reviews": 275,
+      "url": "https://www.amazon.com/Big-Dreams-Ultra-Comfy-Protection-Hypoallergenic/dp/B0H4232TC4/ref=zg_bsnr_g_baby-products_d_sccl_10/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 88,
@@ -192,8 +1815,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71sFw9pSVuL._AC_UL300_SR300,200_.jpg",
       "price": "$8.99",
       "rating": 4.8,
-      "reviews": 90,
-      "url": "https://www.amazon.com/Stroller-Food-Grade-No%E2%80%91Tangle-Withstands-Adjustable/dp/B0H6DJRFZM/ref=zg_bsnr_g_baby-products_d_sccl_11/135-0253534-5189838",
+      "reviews": 91,
+      "url": "https://www.amazon.com/Stroller-Food-Grade-No%E2%80%91Tangle-Withstands-Adjustable/dp/B0H6DJRFZM/ref=zg_bsnr_g_baby-products_d_sccl_11/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 81,
@@ -209,9 +1832,9 @@
       "title": "eufy Heated Massage Wearable Breast Pump S2 Pro, Charging Case | HeatFlow 2.0, VibraPump Massage, Nipple Light, Full Mil",
       "image": "https://images-na.ssl-images-amazon.com/images/I/71PwlhmB8rL._AC_UL300_SR300,200_.jpg",
       "price": "$359.99",
-      "rating": 4.3,
-      "reviews": 43,
-      "url": "https://www.amazon.com/eufy-Wearable-Charging-VibraPump-Double-Sealed/dp/B0HFK3GXZK/ref=zg_bsnr_g_baby-products_d_sccl_12/135-0253534-5189838",
+      "rating": 4.2,
+      "reviews": 45,
+      "url": "https://www.amazon.com/eufy-Wearable-Charging-VibraPump-Double-Sealed/dp/B0HFK3GXZK/ref=zg_bsnr_g_baby-products_d_sccl_12/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 75,
@@ -227,12 +1850,12 @@
       "title": "Baby Stocking Stuffers First Christmas Silicone Golf-Themed Baby Teether | Sensory Chew Toys Over 3 Months - BPA Free Ba",
       "image": "https://images-na.ssl-images-amazon.com/images/I/6173MO7yylL._AC_UL300_SR300,200_.jpg",
       "price": "$12.99",
-      "rating": 0.0,
-      "reviews": 0,
-      "url": "https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Golf-Themed/dp/B0HN7BM5D9/ref=zg_bsnr_g_baby-products_d_sccl_13/135-0253534-5189838",
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Golf-Themed/dp/B0HN7BM5D9/ref=zg_bsnr_g_baby-products_d_sccl_13/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
-        "score": 75,
+        "score": 81,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta natalidad. Compra emocional: el precio no es barrera para los padres.",
@@ -247,7 +1870,7 @@
       "price": "$9.99",
       "rating": 4.8,
       "reviews": 18,
-      "url": "https://www.amazon.com/NumNum-Penguin-Teether/dp/B0GGV99DYT/ref=zg_bsnr_g_baby-products_d_sccl_14/135-0253534-5189838",
+      "url": "https://www.amazon.com/NumNum-Penguin-Teether/dp/B0GGV99DYT/ref=zg_bsnr_g_baby-products_d_sccl_14/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 81,
@@ -264,8 +1887,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/610+ydsPxAL._AC_UL300_SR300,200_.jpg",
       "price": "$9.82",
       "rating": 4.6,
-      "reviews": 69,
-      "url": "https://www.amazon.com/Munchkin-Miracle-Toddlers-Spill-proof-spoutless/dp/B0HH93R3ZL/ref=zg_bsnr_g_baby-products_d_sccl_15/135-0253534-5189838",
+      "reviews": 70,
+      "url": "https://www.amazon.com/Munchkin-Miracle-Toddlers-Spill-proof-spoutless/dp/B0HH93R3ZL/ref=zg_bsnr_g_baby-products_d_sccl_15/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 81,
@@ -283,7 +1906,7 @@
       "price": "$9.99",
       "rating": 4.8,
       "reviews": 41,
-      "url": "https://www.amazon.com/Teething-Silicone-Teether-Dishwasher-Multi-Texture/dp/B0HC2DZ183/ref=zg_bsnr_g_baby-products_d_sccl_16/135-0253534-5189838",
+      "url": "https://www.amazon.com/Teething-Silicone-Teether-Dishwasher-Multi-Texture/dp/B0HC2DZ183/ref=zg_bsnr_g_baby-products_d_sccl_16/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 79,
@@ -298,10 +1921,10 @@
       "asin": "B0HDPH1XBP",
       "title": "XYLOVENT Baby Bath Seat for Babies Sitting Up with Thermometer Back Hollow | Opening Arm,Secure Baby Bath Chair,Stable I",
       "image": "https://images-na.ssl-images-amazon.com/images/I/617DUOmzn+L._AC_UL300_SR300,200_.jpg",
-      "price": "$48.99",
+      "price": "$49.99",
       "rating": 4.6,
       "reviews": 54,
-      "url": "https://www.amazon.com/XYLOVENT-Sitting-Thermometer-Opening-Toddler/dp/B0HDPH1XBP/ref=zg_bsnr_g_baby-products_d_sccl_17/135-0253534-5189838",
+      "url": "https://www.amazon.com/XYLOVENT-Sitting-Thermometer-Opening-Toddler/dp/B0HDPH1XBP/ref=zg_bsnr_g_baby-products_d_sccl_17/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 87,
@@ -316,10 +1939,10 @@
       "asin": "B0HFC7S1FX",
       "title": "2-in-1 Baby Teething Rattle Toys 3-6 6-12 Months, BPA Free Silicone Teether | Dinosaur-Shaped, Easy Grasp, Easy to Clean",
       "image": "https://images-na.ssl-images-amazon.com/images/I/71fnTnJaUXL._AC_UL300_SR300,200_.jpg",
-      "price": "$12.99",
+      "price": "$13.99",
       "rating": 4.8,
       "reviews": 31,
-      "url": "https://www.amazon.com/Teething-Silicone-Teether-Dinosaur-Shaped-Multi-Textures/dp/B0HFC7S1FX/ref=zg_bsnr_g_baby-products_d_sccl_18/135-0253534-5189838",
+      "url": "https://www.amazon.com/Teething-Silicone-Teether-Dinosaur-Shaped-Multi-Textures/dp/B0HFC7S1FX/ref=zg_bsnr_g_baby-products_d_sccl_18/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 79,
@@ -337,7 +1960,7 @@
       "price": "$27.54",
       "rating": 4.1,
       "reviews": 32,
-      "url": "https://www.amazon.com/SQEQE-Soother-Breathing-Newborns-Soothing/dp/B0H98Q7NNP/ref=zg_bsnr_g_baby-products_d_sccl_19/135-0253534-5189838",
+      "url": "https://www.amazon.com/SQEQE-Soother-Breathing-Newborns-Soothing/dp/B0H98Q7NNP/ref=zg_bsnr_g_baby-products_d_sccl_19/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 89,
@@ -352,10 +1975,10 @@
       "asin": "B0GZ8G318D",
       "title": "GORILLA GRIP Padded Car Seat Travel Bag for Airplane, Universal Fit, Black | Tear and Water Resistant, Holds Up to 50lbs",
       "image": "https://images-na.ssl-images-amazon.com/images/I/615ciqtwbBL._AC_UL300_SR300,200_.jpg",
-      "price": "$28.99",
+      "price": "$29.99",
       "rating": 4.7,
       "reviews": 18,
-      "url": "https://www.amazon.com/GORILLA-GRIP-Car-Seat-Travel-Bag/dp/B0GZ8G318D/ref=zg_bsnr_g_baby-products_d_sccl_20/135-0253534-5189838",
+      "url": "https://www.amazon.com/GORILLA-GRIP-Car-Seat-Travel-Bag/dp/B0GZ8G318D/ref=zg_bsnr_g_baby-products_d_sccl_20/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 91,
@@ -373,7 +1996,7 @@
       "price": "$9.99",
       "rating": 4.8,
       "reviews": 35,
-      "url": "https://www.amazon.com/Christmas-Stocking-Textured-Teething-Stuffers/dp/B0HMQKSVTF/ref=zg_bsnr_g_baby-products_d_sccl_21/135-0253534-5189838",
+      "url": "https://www.amazon.com/Christmas-Stocking-Textured-Teething-Stuffers/dp/B0HMQKSVTF/ref=zg_bsnr_g_baby-products_d_sccl_21/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 79,
@@ -390,8 +2013,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61TvNVDoUyL._AC_UL300_SR300,200_.jpg",
       "price": "$31.99",
       "rating": 4.5,
-      "reviews": 674,
-      "url": "https://www.amazon.com/Stuffed-Organizer-Capacity-Playroom-Bedroom-54-3/dp/B0F8HD3HJF/ref=zg_bsnr_g_baby-products_d_sccl_22/135-0253534-5189838",
+      "reviews": 676,
+      "url": "https://www.amazon.com/Stuffed-Organizer-Capacity-Playroom-Bedroom-54-3/dp/B0F8HD3HJF/ref=zg_bsnr_g_baby-products_d_sccl_22/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 85,
@@ -409,7 +2032,7 @@
       "price": "$19.99",
       "rating": 4.9,
       "reviews": 1959,
-      "url": "https://www.amazon.com/Unnivoll-Muslin-Cloths-Burping-Absorbent/dp/B0C6KNHFP3/ref=zg_bsnr_g_baby-products_d_sccl_23/135-0253534-5189838",
+      "url": "https://www.amazon.com/Unnivoll-Muslin-Cloths-Burping-Absorbent/dp/B0C6KNHFP3/ref=zg_bsnr_g_baby-products_d_sccl_23/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 85,
@@ -427,7 +2050,7 @@
       "price": "$12.99",
       "rating": 4.9,
       "reviews": 25,
-      "url": "https://www.amazon.com/Teething-Silicone-Dinosaur-Shaped-Multi-Textured-BPA-Free/dp/B0HFC628CC/ref=zg_bsnr_g_baby-products_d_sccl_24/135-0253534-5189838",
+      "url": "https://www.amazon.com/Teething-Silicone-Dinosaur-Shaped-Multi-Textured-BPA-Free/dp/B0HFC628CC/ref=zg_bsnr_g_baby-products_d_sccl_24/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 79,
@@ -445,7 +2068,7 @@
       "price": "$9.99",
       "rating": 5.0,
       "reviews": 31,
-      "url": "https://www.amazon.com/Teething-Silicone-Multi-Textures-Dishwasher-Newborns/dp/B0HHQJ6VBX/ref=zg_bsnr_g_baby-products_d_sccl_25/135-0253534-5189838",
+      "url": "https://www.amazon.com/Teething-Silicone-Multi-Textures-Dishwasher-Newborns/dp/B0HHQJ6VBX/ref=zg_bsnr_g_baby-products_d_sccl_25/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 79,
@@ -463,7 +2086,7 @@
       "price": "$9.99",
       "rating": 4.2,
       "reviews": 27,
-      "url": "https://www.amazon.com/Personalized-Receiving-Newborns-Handmade-Essentials/dp/B0HKSKR9G5/ref=zg_bsnr_g_baby-products_d_sccl_26/135-0253534-5189838",
+      "url": "https://www.amazon.com/Personalized-Receiving-Newborns-Handmade-Essentials/dp/B0HKSKR9G5/ref=zg_bsnr_g_baby-products_d_sccl_26/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 77,
@@ -481,7 +2104,7 @@
       "price": "$19.99",
       "rating": 4.4,
       "reviews": 30,
-      "url": "https://www.amazon.com/biom-Refillable-Dispenser-Refill-dispenser/dp/B0HNWW2QM5/ref=zg_bsnr_g_baby-products_d_sccl_27/135-0253534-5189838",
+      "url": "https://www.amazon.com/biom-Refillable-Dispenser-Refill-dispenser/dp/B0HNWW2QM5/ref=zg_bsnr_g_baby-products_d_sccl_27/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 89,
@@ -498,8 +2121,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/81qyctgWysL._AC_UL300_SR300,200_.jpg",
       "price": "$28.99",
       "rating": 4.4,
-      "reviews": 54,
-      "url": "https://www.amazon.com/FIEMOL-Sleeping-Sleeves-Wearable-Blanket/dp/B0H2VYMJ5B/ref=zg_bsnr_g_baby-products_d_sccl_28/135-0253534-5189838",
+      "reviews": 55,
+      "url": "https://www.amazon.com/FIEMOL-Sleeping-Sleeves-Wearable-Blanket/dp/B0H2VYMJ5B/ref=zg_bsnr_g_baby-products_d_sccl_28/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 89,
@@ -517,7 +2140,7 @@
       "price": "$7.99",
       "rating": 4.7,
       "reviews": 192,
-      "url": "https://www.amazon.com/Teething-Silicone-Teether-Months-Sensory/dp/B0GYN8ZXV1/ref=zg_bsnr_g_baby-products_d_sccl_29/135-0253534-5189838",
+      "url": "https://www.amazon.com/Teething-Silicone-Teether-Months-Sensory/dp/B0GYN8ZXV1/ref=zg_bsnr_g_baby-products_d_sccl_29/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 76,
@@ -534,8 +2157,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71GcOiIAkEL._AC_UL300_SR300,200_.jpg",
       "price": "$44.09",
       "rating": 4.4,
-      "reviews": 290,
-      "url": "https://www.amazon.com/Portable-Nutrients-Preserved-Capacity-Long-Lasting/dp/B0HLP4ZRTG/ref=zg_bsnr_g_baby-products_d_sccl_30/135-0253534-5189838",
+      "reviews": 292,
+      "url": "https://www.amazon.com/Portable-Nutrients-Preserved-Capacity-Long-Lasting/dp/B0HLP4ZRTG/ref=zg_bsnr_g_baby-products_d_sccl_30/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 82,
@@ -552,17 +2175,17 @@
       "asin": "B0HCYX8QBJ",
       "title": "Miracase Silicone & Magnetic for iPhone 18 Pro Max Case, Burgundy | Compatible with MagSafe, Camera Control Cover, Premi",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61PxlVyu8NL._AC_UL300_SR300,200_.jpg",
-      "price": "$19.79",
+      "price": "$21.99",
       "rating": 4.4,
-      "reviews": 86567,
-      "url": "https://www.amazon.com/Miracase-Silicone-Compatible-Shockproof-Protection/dp/B0HCYX8QBJ/ref=zg_bsnr_g_wireless_d_sccl_1/135-0253534-5189838",
+      "reviews": 86571,
+      "url": "https://www.amazon.com/Miracase-Silicone-Compatible-Shockproof-Protection/dp/B0HCYX8QBJ/ref=zg_bsnr_g_wireless_d_sccl_1/145-9598728-6939958",
       "monthly_sales_est": 6000,
       "panama": {
         "score": 80,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Producto muy validado con ~6,000 ventas/mes en Amazon USA. Producto muy competido en USA (86,567 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Producto muy validado con ~6,000 ventas/mes en Amazon USA. Producto muy competido en USA (86,571 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -572,15 +2195,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/612y09a1duL._AC_UL300_SR300,200_.jpg",
       "price": "$9.99",
       "rating": 4.5,
-      "reviews": 49487,
-      "url": "https://www.amazon.com/Charger-Charging-iPhones-Tablets-Android/dp/B0HHJLK7RY/ref=zg_bsnr_g_wireless_d_sccl_2/135-0253534-5189838",
+      "reviews": 49490,
+      "url": "https://www.amazon.com/Charger-Charging-iPhones-Tablets-Android/dp/B0HHJLK7RY/ref=zg_bsnr_g_wireless_d_sccl_2/145-9598728-6939958",
       "monthly_sales_est": 3500,
       "panama": {
         "score": 70,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (49,487 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (49,490 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -590,15 +2213,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71hDOHn7KkL._AC_UL300_SR300,200_.jpg",
       "price": "$19.98",
       "rating": 4.4,
-      "reviews": 17668,
-      "url": "https://www.amazon.com/Magnetic-Protection-Compatible-Translucent-Shockproof/dp/B0HGQK86HR/ref=zg_bsnr_g_wireless_d_sccl_3/135-0253534-5189838",
+      "reviews": 17673,
+      "url": "https://www.amazon.com/Magnetic-Protection-Compatible-Translucent-Shockproof/dp/B0HGQK86HR/ref=zg_bsnr_g_wireless_d_sccl_3/145-9598728-6939958",
       "monthly_sales_est": 3500,
       "panama": {
         "score": 80,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (17,668 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (17,673 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -608,15 +2231,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71Z9+2mPZVL._AC_UL300_SR300,200_.jpg",
       "price": "$16.98",
       "rating": 4.5,
-      "reviews": 30765,
-      "url": "https://www.amazon.com/SuydanBox-Protector-Protection-Shockproof-Protective/dp/B0HJZRY785/ref=zg_bsnr_g_wireless_d_sccl_4/135-0253534-5189838",
+      "reviews": 30785,
+      "url": "https://www.amazon.com/SuydanBox-Protector-Protection-Shockproof-Protective/dp/B0HJZRY785/ref=zg_bsnr_g_wireless_d_sccl_4/145-9598728-6939958",
       "monthly_sales_est": 2200,
       "panama": {
         "score": 82,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Producto muy competido en USA (30,765 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Producto muy competido en USA (30,785 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -626,8 +2249,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71PfoOi0WnL._AC_UL300_SR300,200_.jpg",
       "price": "$9.99",
       "rating": 4.7,
-      "reviews": 582,
-      "url": "https://www.amazon.com/DuiDuiQ-Aesthetic-Dual-layer-Shockproof-Protective/dp/B0HFMV9KL6/ref=zg_bsnr_g_wireless_d_sccl_5/135-0253534-5189838",
+      "reviews": 585,
+      "url": "https://www.amazon.com/DuiDuiQ-Aesthetic-Dual-layer-Shockproof-Protective/dp/B0HFMV9KL6/ref=zg_bsnr_g_wireless_d_sccl_5/145-9598728-6939958",
       "monthly_sales_est": 2200,
       "panama": {
         "score": 73,
@@ -644,15 +2267,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61kfAboGr+L._AC_UL300_SR300,200_.jpg",
       "price": "$15.29",
       "rating": 4.3,
-      "reviews": 41482,
-      "url": "https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Installation/dp/B0H9WVMZJ3/ref=zg_bsnr_g_wireless_d_sccl_6/135-0253534-5189838",
+      "reviews": 41483,
+      "url": "https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Installation/dp/B0H9WVMZJ3/ref=zg_bsnr_g_wireless_d_sccl_6/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 77,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (41,482 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (41,483 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -662,15 +2285,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61jlD8Dho0L._AC_UL300_SR300,200_.jpg",
       "price": "$9.99",
       "rating": 4.6,
-      "reviews": 161552,
-      "url": "https://www.amazon.com/ORNARTO-Silicone-Shockproof-Anti-Scratch-Microfiber/dp/B0H5W6C4GJ/ref=zg_bsnr_g_wireless_d_sccl_7/135-0253534-5189838",
+      "reviews": 161579,
+      "url": "https://www.amazon.com/ORNARTO-Silicone-Shockproof-Anti-Scratch-Microfiber/dp/B0H5W6C4GJ/ref=zg_bsnr_g_wireless_d_sccl_7/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 67,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (161,552 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (161,579 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -680,15 +2303,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71Nht+GIOrL._AC_UL300_SR300,200_.jpg",
       "price": "$5.29",
       "rating": 4.4,
-      "reviews": 6103,
-      "url": "https://www.amazon.com/TZGZT-iPhone-Pro-Max-Industrial%E2%80%91Grade/dp/B0H88DCWJL/ref=zg_bsnr_g_wireless_d_sccl_8/135-0253534-5189838",
+      "reviews": 6108,
+      "url": "https://www.amazon.com/TZGZT-iPhone-Pro-Max-Industrial%E2%80%91Grade/dp/B0H88DCWJL/ref=zg_bsnr_g_wireless_d_sccl_8/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 65,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (6,103 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (6,108 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -698,15 +2321,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71TvkSedw8L._AC_UL300_SR300,200_.jpg",
       "price": "$9.99",
       "rating": 4.5,
-      "reviews": 222372,
-      "url": "https://www.amazon.com/JETech-Protector-Installation-Resistant-Anti-Fingerprint/dp/B0HBVV6JV1/ref=zg_bsnr_g_wireless_d_sccl_9/135-0253534-5189838",
+      "reviews": 222431,
+      "url": "https://www.amazon.com/JETech-Protector-Installation-Resistant-Anti-Fingerprint/dp/B0HBVV6JV1/ref=zg_bsnr_g_wireless_d_sccl_9/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 67,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (222,372 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (222,431 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -716,15 +2339,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71h7IkWXB1L._AC_UL300_SR300,200_.jpg",
       "price": "$24.99",
       "rating": 4.5,
-      "reviews": 8221,
-      "url": "https://www.amazon.com/iPhone-Pro-Max-6-9-Shatterproof/dp/B0HF851VYH/ref=zg_bsnr_g_wireless_d_sccl_10/135-0253534-5189838",
+      "reviews": 8225,
+      "url": "https://www.amazon.com/iPhone-Pro-Max-6-9-Shatterproof/dp/B0HF851VYH/ref=zg_bsnr_g_wireless_d_sccl_10/145-9598728-6939958",
       "monthly_sales_est": 1400,
       "panama": {
         "score": 79,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (8,221 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (8,225 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -734,15 +2357,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71DxanDiqUL._AC_UL300_SR300,200_.jpg",
       "price": "$9.95",
       "rating": 4.5,
-      "reviews": 81584,
-      "url": "https://www.amazon.com/Ferilinso-iPhone-Pro-Max-Shatterproof/dp/B0HB5FPY3B/ref=zg_bsnr_g_wireless_d_sccl_11/135-0253534-5189838",
+      "reviews": 81590,
+      "url": "https://www.amazon.com/Ferilinso-iPhone-Pro-Max-Shatterproof/dp/B0HB5FPY3B/ref=zg_bsnr_g_wireless_d_sccl_11/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 67,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (81,584 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (81,590 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -752,15 +2375,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71LdFvMGs5L._AC_UL300_SR300,200_.jpg",
       "price": "$8.89",
       "rating": 4.4,
-      "reviews": 229987,
-      "url": "https://www.amazon.com/Ferilinso-iPhone-Duo-Military-Grade-Shatterproof/dp/B0HCJMYF6T/ref=zg_bsnr_g_wireless_d_sccl_12/135-0253534-5189838",
+      "reviews": 229992,
+      "url": "https://www.amazon.com/Ferilinso-iPhone-Duo-Military-Grade-Shatterproof/dp/B0HCJMYF6T/ref=zg_bsnr_g_wireless_d_sccl_12/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 65,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (229,987 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (229,992 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -771,7 +2394,7 @@
       "price": "$9.99",
       "rating": 4.6,
       "reviews": 22793,
-      "url": "https://www.amazon.com/Temdan-Compatible-Anti-Yellowing-Military-Grade-Protection/dp/B0HGXC1M27/ref=zg_bsnr_g_wireless_d_sccl_13/135-0253534-5189838",
+      "url": "https://www.amazon.com/Temdan-Compatible-Anti-Yellowing-Military-Grade-Protection/dp/B0HGXC1M27/ref=zg_bsnr_g_wireless_d_sccl_13/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 67,
@@ -788,8 +2411,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/81X9NUcQi0L._AC_UL300_SR300,200_.jpg",
       "price": "$44.99",
       "rating": 4.6,
-      "reviews": 1629,
-      "url": "https://www.amazon.com/Apple-iPhone-TechWoven-Case-MagSafe/dp/B0HJBHCSHY/ref=zg_bsnr_g_wireless_d_sccl_14/135-0253534-5189838",
+      "reviews": 1639,
+      "url": "https://www.amazon.com/Apple-iPhone-TechWoven-Case-MagSafe/dp/B0HJBHCSHY/ref=zg_bsnr_g_wireless_d_sccl_14/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 78,
@@ -806,8 +2429,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71gM5UCCB1L._AC_UL300_SR300,200_.jpg",
       "price": "$19.99",
       "rating": 4.8,
-      "reviews": 612,
-      "url": "https://www.amazon.com/Anker-Nano-Charger-Neo-Dynamic/dp/B0H7BYWCNG/ref=zg_bsnr_g_wireless_d_sccl_15/135-0253534-5189838",
+      "reviews": 619,
+      "url": "https://www.amazon.com/Anker-Nano-Charger-Neo-Dynamic/dp/B0H7BYWCNG/ref=zg_bsnr_g_wireless_d_sccl_15/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 82,
@@ -824,8 +2447,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61fLnuU-3iL._AC_UL300_SR300,200_.jpg",
       "price": "$92.99",
       "rating": 4.4,
-      "reviews": 1280,
-      "url": "https://www.amazon.com/ANKER-10000mAh-Magnetic-Portable-Charger/dp/B0GVYMQ3GT/ref=zg_bsnr_g_wireless_d_sccl_16/135-0253534-5189838",
+      "reviews": 1292,
+      "url": "https://www.amazon.com/ANKER-10000mAh-Magnetic-Portable-Charger/dp/B0GVYMQ3GT/ref=zg_bsnr_g_wireless_d_sccl_16/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 62,
@@ -842,15 +2465,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61ufhswY9EL._AC_UL300_SR300,200_.jpg",
       "price": "$35.47",
       "rating": 4.6,
-      "reviews": 2689,
-      "url": "https://www.amazon.com/Magsafe-Portable-Charger-5000mAh-Magnetic/dp/B0HMKPPM6V/ref=zg_bsnr_g_wireless_d_sccl_17/135-0253534-5189838",
+      "reviews": 2621,
+      "url": "https://www.amazon.com/Magsafe-Portable-Charger-5000mAh-Magnetic/dp/B0HMKPPM6V/ref=zg_bsnr_g_wireless_d_sccl_17/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 73,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (2,689 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (2,621 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -860,15 +2483,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71U4o8wvc3L._AC_UL300_SR300,200_.jpg",
       "price": "$19.79",
       "rating": 4.4,
-      "reviews": 66010,
-      "url": "https://www.amazon.com/Diaclara-Anti%E2%80%91Scratch-Touch%E2%80%91Sensitive-Dual%E2%80%91Layer-Protection/dp/B0HCY3CFR8/ref=zg_bsnr_g_wireless_d_sccl_18/135-0253534-5189838",
+      "reviews": 66002,
+      "url": "https://www.amazon.com/Diaclara-Anti%E2%80%91Scratch-Touch%E2%80%91Sensitive-Dual%E2%80%91Layer-Protection/dp/B0HCY3CFR8/ref=zg_bsnr_g_wireless_d_sccl_18/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 75,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (66,010 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (66,002 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -878,15 +2501,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71pKLbNQYWL._AC_UL300_SR300,200_.jpg",
       "price": "$19.79",
       "rating": 4.2,
-      "reviews": 36534,
-      "url": "https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Anti-Scratch/dp/B0HB3MWXVN/ref=zg_bsnr_g_wireless_d_sccl_19/135-0253534-5189838",
+      "reviews": 36537,
+      "url": "https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Anti-Scratch/dp/B0HB3MWXVN/ref=zg_bsnr_g_wireless_d_sccl_19/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 75,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (36,534 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (36,537 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -896,15 +2519,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/81xxbgW372L._AC_UL300_SR300,200_.jpg",
       "price": "$9.99",
       "rating": 4.4,
-      "reviews": 3788,
-      "url": "https://www.amazon.com/Goton-Protector-Compatible-Invisible-Shockproof/dp/B0HF7Q2PF1/ref=zg_bsnr_g_wireless_d_sccl_20/135-0253534-5189838",
+      "reviews": 3790,
+      "url": "https://www.amazon.com/Goton-Protector-Compatible-Invisible-Shockproof/dp/B0HF7Q2PF1/ref=zg_bsnr_g_wireless_d_sccl_20/145-9598728-6939958",
       "monthly_sales_est": 850,
       "panama": {
         "score": 63,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (3,788 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (3,790 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -914,15 +2537,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71w66IhYqTL._AC_UL300_SR300,200_.jpg",
       "price": "$13.49",
       "rating": 4.3,
-      "reviews": 3417,
-      "url": "https://www.amazon.com/WSKEN-iPhone-18-Camera-Protector/dp/B0HD74J9KB/ref=zg_bsnr_g_wireless_d_sccl_21/135-0253534-5189838",
+      "reviews": 3426,
+      "url": "https://www.amazon.com/WSKEN-iPhone-18-Camera-Protector/dp/B0HD74J9KB/ref=zg_bsnr_g_wireless_d_sccl_21/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 63,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (3,417 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (3,426 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -932,15 +2555,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/715oqAl-chL._AC_UL300_SR300,200_.jpg",
       "price": "$13.98",
       "rating": 4.6,
-      "reviews": 35879,
-      "url": "https://www.amazon.com/Vooii-Compatible-Protection-Soft-Touch-Microfiber/dp/B0HC3CW1BG/ref=zg_bsnr_g_wireless_d_sccl_22/135-0253534-5189838",
+      "reviews": 35892,
+      "url": "https://www.amazon.com/Vooii-Compatible-Protection-Soft-Touch-Microfiber/dp/B0HC3CW1BG/ref=zg_bsnr_g_wireless_d_sccl_22/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 65,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (35,879 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (35,892 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -950,8 +2573,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61t+VwtaRzL._AC_UL300_SR300,200_.jpg",
       "price": "$34.99",
       "rating": 4.4,
-      "reviews": 401,
-      "url": "https://www.amazon.com/OtterBox-iPhone-Lumen-Case-Built/dp/B0H777PCPB/ref=zg_bsnr_g_wireless_d_sccl_23/135-0253534-5189838",
+      "reviews": 403,
+      "url": "https://www.amazon.com/OtterBox-iPhone-Lumen-Case-Built/dp/B0H777PCPB/ref=zg_bsnr_g_wireless_d_sccl_23/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 81,
@@ -968,15 +2591,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/81qGw-H647L._AC_UL300_SR300,200_.jpg",
       "price": "$23.39",
       "rating": 4.6,
-      "reviews": 11834,
-      "url": "https://www.amazon.com/TORRAS-iPhone-Protection-Protective-Translucent/dp/B0H5WCM36M/ref=zg_bsnr_g_wireless_d_sccl_24/135-0253534-5189838",
+      "reviews": 11835,
+      "url": "https://www.amazon.com/TORRAS-iPhone-Protection-Protective-Translucent/dp/B0H5WCM36M/ref=zg_bsnr_g_wireless_d_sccl_24/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 77,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (11,834 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (11,835 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -986,8 +2609,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61fvCZcdXhL._AC_UL300_SR300,200_.jpg",
       "price": "$71.00",
       "rating": 4.4,
-      "reviews": 562,
-      "url": "https://www.amazon.com/Distraction-Blocker-iPhone-Android-Improve/dp/B0H27K9CYD/ref=zg_bsnr_g_wireless_d_sccl_25/135-0253534-5189838",
+      "reviews": 565,
+      "url": "https://www.amazon.com/Distraction-Blocker-iPhone-Android-Improve/dp/B0H27K9CYD/ref=zg_bsnr_g_wireless_d_sccl_25/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 70,
@@ -1004,15 +2627,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71mdEH0KRJL._AC_UL300_SR300,200_.jpg",
       "price": "$44.99",
       "rating": 4.4,
-      "reviews": 38770,
-      "url": "https://www.amazon.com/ESR-Long-Lasting-Anti-Yellowing-Protection-Compatible/dp/B0HGFL7YZ5/ref=zg_bsnr_g_wireless_d_sccl_26/135-0253534-5189838",
+      "reviews": 38795,
+      "url": "https://www.amazon.com/ESR-Long-Lasting-Anti-Yellowing-Protection-Compatible/dp/B0HGFL7YZ5/ref=zg_bsnr_g_wireless_d_sccl_26/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 71,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (38,770 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (38,795 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -1022,15 +2645,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/61gIgRfdabL._AC_UL300_SR300,200_.jpg",
       "price": "$16.99",
       "rating": 4.7,
-      "reviews": 3533,
-      "url": "https://www.amazon.com/Symcele-Compatible-Protection-Shockproof-Translucent/dp/B0HL897G98/ref=zg_bsnr_g_wireless_d_sccl_27/135-0253534-5189838",
+      "reviews": 3536,
+      "url": "https://www.amazon.com/Symcele-Compatible-Protection-Shockproof-Translucent/dp/B0HL897G98/ref=zg_bsnr_g_wireless_d_sccl_27/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 77,
         "level": "MEDIO",
         "emoji": "🟡",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (3,533 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (3,536 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     },
     {
@@ -1038,10 +2661,10 @@
       "asin": "B0H74PY2DB",
       "title": "PopSockets Low-Pro Grip for MagSafe, Thin Profile- Black | Ultra-Slim Phone Grip, Flat, Pocketable, Thin, Durable, Black",
       "image": "https://images-na.ssl-images-amazon.com/images/I/71iLtgG-xTL._AC_UL300_SR300,200_.jpg",
-      "price": "$39.99",
+      "price": "$35.99",
       "rating": 3.8,
-      "reviews": 588,
-      "url": "https://www.amazon.com/PopSockets-Low-Pro-Profile-Ultra-Slim-Pocketable/dp/B0H74PY2DB/ref=zg_bsnr_g_wireless_d_sccl_28/135-0253534-5189838",
+      "reviews": 597,
+      "url": "https://www.amazon.com/PopSockets-Low-Pro-Profile-Ultra-Slim-Pocketable/dp/B0H74PY2DB/ref=zg_bsnr_g_wireless_d_sccl_28/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 74,
@@ -1058,8 +2681,8 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71F5MZuYXWL._AC_UL300_SR300,200_.jpg",
       "price": "$8.90",
       "rating": 4.6,
-      "reviews": 472,
-      "url": "https://www.amazon.com/COFFKER-Case-Compatible-Silicone-Anti-Scratch/dp/B0H93N6JYM/ref=zg_bsnr_g_wireless_d_sccl_29/135-0253534-5189838",
+      "reviews": 474,
+      "url": "https://www.amazon.com/COFFKER-Case-Compatible-Silicone-Anti-Scratch/dp/B0H93N6JYM/ref=zg_bsnr_g_wireless_d_sccl_29/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 71,
@@ -1076,15 +2699,15 @@
       "image": "https://images-na.ssl-images-amazon.com/images/I/71vYzvBT-oL._AC_UL300_SR300,200_.jpg",
       "price": "$9.98",
       "rating": 4.6,
-      "reviews": 12531,
-      "url": "https://www.amazon.com/SPIDERCASE-Protection-Translucent-Shockproof-Anti-Fingerprint/dp/B0H5C719C8/ref=zg_bsnr_g_wireless_d_sccl_30/135-0253534-5189838",
+      "reviews": 12539,
+      "url": "https://www.amazon.com/SPIDERCASE-Protection-Translucent-Shockproof-Anti-Fingerprint/dp/B0H5C719C8/ref=zg_bsnr_g_wireless_d_sccl_30/145-9598728-6939958",
       "monthly_sales_est": 550,
       "panama": {
         "score": 65,
         "level": "BAJO",
         "emoji": "🔴",
         "notes": "Alta penetración smartphones. Accesorios con identidad visual se diferencian.",
-        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (12,531 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (12,539 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales."
       }
     }
   ]
