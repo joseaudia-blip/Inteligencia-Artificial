@@ -1,0 +1,2947 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🆕 Nuevos en Amazon Panamá — Wednesday 16 Dec 2026</title>
+<meta name="theme-color" content="#1a1a2e">
+<style>
+  :root {
+    --radius: 14px;
+    --shadow: 0 2px 12px rgba(0,0,0,.08);
+    --bg: #f0f2f5;
+    --surface: #fff;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+          background: var(--bg); color: var(--text); font-size: 16px; }
+
+  /* ── HEADER ─────────────────────────────────── */
+  .header { background: linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);
+             color: #fff; padding: 24px 20px 20px; text-align: center; }
+  .header h1 { font-size: clamp(1.1rem,4vw,1.6rem); font-weight: 800;
+                letter-spacing: -.5px; line-height: 1.2; }
+  .header-sub { color: #94a3b8; font-size: .85rem; margin-top: 6px; }
+  .header-stats { display: flex; justify-content: center; gap: 8px;
+                   margin-top: 14px; flex-wrap: wrap; }
+  .stat-pill { background: rgba(255,255,255,.12); border-radius: 999px;
+                padding: 6px 14px; font-size: .8rem; font-weight: 600; }
+
+  /* ── SECTIONS ────────────────────────────────── */
+  .section { max-width: 1300px; margin: 20px auto; padding: 0 12px; }
+  .section-title { font-size: 1rem; font-weight: 700; margin-bottom: 14px;
+                    display: flex; align-items: center; gap: 8px; }
+
+  /* ── SUMMARY GRID ────────────────────────────── */
+  .summary-grid { display: grid;
+                   grid-template-columns: repeat(auto-fill,minmax(110px,1fr));
+                   gap: 10px; }
+  .summary-card { background: var(--surface); border-radius: var(--radius);
+                   padding: 12px 10px; box-shadow: var(--shadow);
+                   cursor: pointer; transition: transform .15s, box-shadow .15s;
+                   text-align: center; }
+  .summary-card:hover, .summary-card:active { transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,.14); }
+  .summary-card.active-filter { outline: 2.5px solid; }
+  .sum-emoji { font-size: 1.6rem; }
+  .sum-name { font-size: .75rem; font-weight: 700; margin: 5px 0 3px;
+               color: var(--text); line-height: 1.3; }
+  .sum-score { font-size: .68rem; color: var(--muted); }
+  .sum-top { display: none; }
+
+  /* ── STICKY FILTER BAR ───────────────────────── */
+  .filter-bar-wrap { position: sticky; top: 0; z-index: 100;
+                      background: var(--surface);
+                      border-bottom: 1px solid #e2e8f0;
+                      box-shadow: 0 2px 8px rgba(0,0,0,.07); }
+  .filter-bar { max-width: 1300px; margin: 0 auto;
+                 display: flex; gap: 8px; padding: 10px 12px;
+                 overflow-x: auto; -webkit-overflow-scrolling: touch;
+                 scrollbar-width: none; }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-btn { flex-shrink: 0; background: var(--bg);
+                 border: 1.5px solid #e2e8f0; border-radius: 999px;
+                 padding: 10px 16px; font-size: .8rem; font-weight: 600;
+                 cursor: pointer; transition: all .18s; color: var(--text);
+                 min-height: 44px; white-space: nowrap; }
+  .filter-btn.active { background: var(--cat-color,#1565c0);
+                        border-color: var(--cat-color,#1565c0); color: #fff; }
+
+  /* ── PRODUCT GRID ────────────────────────────── */
+  .products-grid { max-width: 1300px; margin: 0 auto;
+                    padding: 12px 12px 48px;
+                    display: grid;
+                    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+                    gap: 14px; }
+
+  /* ── PRODUCT CARD ────────────────────────────── */
+  .product-card { background: var(--surface); border-radius: var(--radius);
+                   box-shadow: var(--shadow); overflow: hidden;
+                   display: flex; flex-direction: column; position: relative; }
+  .card-rank { position: absolute; top: 10px; left: 10px;
+                background: #1a1a2e; color: #fff; border-radius: 999px;
+                font-size: .72rem; font-weight: 700; padding: 3px 10px; z-index: 2; }
+  .card-image-wrap { height: 190px; background: #f8fafc; display: flex;
+                      align-items: center; justify-content: center; overflow: hidden; }
+  .card-image { width: 100%; height: 100%; object-fit: contain; padding: 14px; }
+  .card-image-placeholder { font-size: 3rem; }
+  .card-body { padding: 14px 14px 16px; display: flex;
+                flex-direction: column; gap: 10px; flex: 1; }
+  .card-cat-badge { font-size: .7rem; font-weight: 700; border-radius: 999px;
+                     padding: 3px 10px; display: inline-block; width: fit-content; }
+  .card-title { font-size: .9rem; font-weight: 600; color: var(--text);
+                 text-decoration: none; line-height: 1.45;
+                 display: -webkit-box; -webkit-line-clamp: 2;
+                 -webkit-box-orient: vertical; overflow: hidden; }
+  .card-meta { display: flex; flex-direction: column; gap: 3px; }
+  .meta-price { font-size: 1.1rem; font-weight: 700; color: #b12704; }
+  .meta-rating { font-size: .82rem; color: var(--muted); }
+
+  /* ── SALES HIGHLIGHT BOX ─────────────────────── */
+  .sales-highlight { display: flex; background: #eff6ff;
+                      border: 1px solid #bfdbfe; border-radius: 10px;
+                      overflow: hidden; }
+  .sales-item { flex: 1; padding: 11px 12px; display: flex;
+                 flex-direction: column; gap: 2px; }
+  .sales-label { font-size: .68rem; color: #6b7280; font-weight: 500; }
+  .sales-value { font-size: 1.05rem; font-weight: 800; color: #1e40af; }
+  .sales-divider { width: 1px; background: #bfdbfe; margin: 8px 0; }
+
+  /* ── PANAMA SECTION ──────────────────────────── */
+  .panama-section { background: #f8fafc; border-radius: 10px; padding: 12px; }
+  .panama-header { display: flex; justify-content: space-between;
+                    align-items: center; font-size: .8rem; font-weight: 700;
+                    margin-bottom: 7px; }
+  .panama-score { font-size: .78rem; font-weight: 700; }
+  .score-bar-wrap { background: #e2e8f0; border-radius: 999px; height: 8px;
+                     overflow: hidden; margin-bottom: 10px; }
+  .score-bar-fill { height: 100%; border-radius: 999px; }
+  .panama-description { display: flex; gap: 6px; align-items: flex-start;
+                          background: #fff; border-radius: 7px; padding: 9px 10px;
+                          border-left: 3px solid #94a3b8; }
+  .desc-icon { font-size: .85rem; flex-shrink: 0; margin-top: 1px; }
+  .desc-text { font-size: .75rem; color: #374151; line-height: 1.55; }
+
+  /* ── VIEW BUTTON ─────────────────────────────── */
+  .view-btn { display: block; text-align: center; background: #1565c0;
+               color: #fff !important; border-radius: 10px; padding: 13px;
+               text-decoration: none; font-size: .88rem; font-weight: 700;
+               margin-top: 4px; letter-spacing: .2px; }
+
+  /* ── TOP 5 GRID ──────────────────────────────── */
+  .top5-grid { display: grid;
+                grid-template-columns: repeat(auto-fill,minmax(280px,1fr));
+                gap: 14px; }
+
+  /* ── FOOTER ──────────────────────────────────── */
+  .footer { text-align: center; padding: 20px 16px 40px;
+             font-size: .75rem; color: var(--muted); line-height: 1.6; }
+
+  /* ══ MOBILE OVERRIDES (≤ 640px) ════════════════ */
+  @media (max-width: 640px) {
+    .header { padding: 20px 16px 16px; }
+    .section { padding: 0 10px; }
+    .summary-grid { grid-template-columns: repeat(4,1fr); gap: 8px; }
+    .sum-name { font-size: .65rem; }
+    .products-grid { grid-template-columns: 1fr; padding: 10px 10px 60px; gap: 12px; }
+    .top5-grid { grid-template-columns: 1fr; }
+    .card-image-wrap { height: 170px; }
+    .card-body { padding: 12px 12px 14px; }
+    .card-title { font-size: .88rem; }
+    .meta-price { font-size: 1.05rem; }
+    .sales-value { font-size: 1rem; }
+    .view-btn { padding: 14px; font-size: .92rem; }
+    .filter-btn { padding: 10px 14px; font-size: .78rem; }
+    .score-bar-wrap { height: 9px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>🆕 Nuevos en Amazon — Panamá</h1>
+  <div class="header-sub">🗓️ Wednesday 16 Dec 2026 · ⏰ 04:55 · New Releases — productos nuevos que están despegando</div>
+  <div class="header-stats">
+    <span class="stat-pill">🔍 7 categorías</span>
+    <span class="stat-pill">📦 60 productos</span>
+    <span class="stat-pill">🇵🇦 Mercado Panamá</span>
+  </div>
+</div>
+
+<!-- FILTROS (sticky — justo bajo el header) -->
+<div class="filter-bar-wrap">
+  <div class="filter-bar">
+    <button class="filter-btn active" data-cat="all" onclick="filterCat(this,'all')">📊 Todas (60)</button><button class="filter-btn" data-cat="belleza" onclick="filterCat(this,'belleza')" style="--cat-color:#d63384">💄 Accesorios Belleza (0)</button><button class="filter-btn" data-cat="viaje" onclick="filterCat(this,'viaje')" style="--cat-color:#1565c0">🧳 Accesorios Viaje (0)</button><button class="filter-btn" data-cat="hogar" onclick="filterCat(this,'hogar')" style="--cat-color:#2e7d32">🏠 Organizadores Hogar (0)</button><button class="filter-btn" data-cat="mascotas" onclick="filterCat(this,'mascotas')" style="--cat-color:#e65100">🐾 Accesorios Mascotas (0)</button><button class="filter-btn" data-cat="fitness" onclick="filterCat(this,'fitness')" style="--cat-color:#6a1b9a">🏋️ Fitness Accesorios (0)</button><button class="filter-btn" data-cat="bebe" onclick="filterCat(this,'bebe')" style="--cat-color:#00838f">👶 Accesorios Bebé (30)</button><button class="filter-btn" data-cat="tech" onclick="filterCat(this,'tech')" style="--cat-color:#37474f">📱 Tech Lifestyle (30)</button>
+  </div>
+</div>
+
+<!-- RESUMEN POR CATEGORÍA -->
+<div class="section">
+  <div class="section-title">📊 Toca una categoría para filtrar</div>
+  <div class="summary-grid">
+    
+<div class="summary-card" data-cat="belleza" style="border-top:3px solid #d63384;color:#d63384" onclick="filterByCat('belleza')" role="button">
+  <div class="sum-emoji">💄</div>
+  <div class="sum-name" style="color:#9ca3af">Sin datos</div>
+</div>
+<div class="summary-card" data-cat="viaje" style="border-top:3px solid #1565c0;color:#1565c0" onclick="filterByCat('viaje')" role="button">
+  <div class="sum-emoji">🧳</div>
+  <div class="sum-name" style="color:#9ca3af">Sin datos</div>
+</div>
+<div class="summary-card" data-cat="hogar" style="border-top:3px solid #2e7d32;color:#2e7d32" onclick="filterByCat('hogar')" role="button">
+  <div class="sum-emoji">🏠</div>
+  <div class="sum-name" style="color:#9ca3af">Sin datos</div>
+</div>
+<div class="summary-card" data-cat="mascotas" style="border-top:3px solid #e65100;color:#e65100" onclick="filterByCat('mascotas')" role="button">
+  <div class="sum-emoji">🐾</div>
+  <div class="sum-name" style="color:#9ca3af">Sin datos</div>
+</div>
+<div class="summary-card" data-cat="fitness" style="border-top:3px solid #6a1b9a;color:#6a1b9a" onclick="filterByCat('fitness')" role="button">
+  <div class="sum-emoji">🏋️</div>
+  <div class="sum-name" style="color:#9ca3af">Sin datos</div>
+</div>
+<div class="summary-card" data-cat="bebe" style="border-top:3px solid #00838f;color:#00838f" onclick="filterByCat('bebe')" role="button">
+  <div class="sum-emoji">👶</div>
+  <div class="sum-name">Accesorios Bebé</div>
+  <div class="sum-score">🇵🇦 82/100</div>
+</div>
+<div class="summary-card" data-cat="tech" style="border-top:3px solid #37474f;color:#37474f" onclick="filterByCat('tech')" role="button">
+  <div class="sum-emoji">📱</div>
+  <div class="sum-name">Tech Lifestyle</div>
+  <div class="sum-score">🇵🇦 72/100</div>
+</div>
+  </div>
+</div>
+
+<!-- TOP 5 DEL DÍA -->
+<div class="section" id="top5-section">
+  <div class="section-title">🏆 Top 5 del día — Mayor potencial en Panamá</div>
+  <div class="top5-grid">
+    
+<div class="product-card" data-category="bebe" data-score="91">
+  <div class="card-rank">#20</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/615ciqtwbBL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/GORILLA-GRIP-Car-Seat-Travel-Bag/dp/B0GZ8G318D/ref=zg_bsnr_g_baby-products_d_sccl_20/135-0253534-5189838" target="_blank" rel="noopener">GORILLA GRIP Padded Car Seat Travel Bag for Airplane, Universal Fit, Black | Tea</a>
+    <div class="card-meta">
+      <span class="meta-price">$28.99</span>
+      <span class="meta-rating">★★★★½ <small>(18 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$24,642</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 91/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:91%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/GORILLA-GRIP-Car-Seat-Travel-Bag/dp/B0GZ8G318D/ref=zg_bsnr_g_baby-products_d_sccl_20/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="90">
+  <div class="card-rank">#4</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61-ur1RuYeL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Diono-Backless-Lightweight-Portable-Washable/dp/B0HPT4NDZJ/ref=zg_bsnr_g_baby-products_d_sccl_4/135-0253534-5189838" target="_blank" rel="noopener">Diono Solana Lite Backless Booster Car Seat,Black Storm | Lightweight & Portable</a>
+    <div class="card-meta">
+      <span class="meta-price">$18.99</span>
+      <span class="meta-rating">★★★★½ <small>(1,143 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~2,200 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$41,778</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 90/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:90%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~2,200 ventas/mes en Amazon USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Diono-Backless-Lightweight-Portable-Washable/dp/B0HPT4NDZJ/ref=zg_bsnr_g_baby-products_d_sccl_4/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="89">
+  <div class="card-rank">#19</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71MAnBIC6ZL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/SQEQE-Soother-Breathing-Newborns-Soothing/dp/B0H98Q7NNP/ref=zg_bsnr_g_baby-products_d_sccl_19/135-0253534-5189838" target="_blank" rel="noopener">SQEQE Baby Sleep Soother Otter, Breathing Stuffed Animal with Sound & Light | Ba</a>
+    <div class="card-meta">
+      <span class="meta-price">$27.54</span>
+      <span class="meta-rating">★★★★ <small>(32 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$23,409</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 89/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:89%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/SQEQE-Soother-Breathing-Newborns-Soothing/dp/B0H98Q7NNP/ref=zg_bsnr_g_baby-products_d_sccl_19/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="89">
+  <div class="card-rank">#27</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/51DtePTKKRL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/biom-Refillable-Dispenser-Refill-dispenser/dp/B0HNWW2QM5/ref=zg_bsnr_g_baby-products_d_sccl_27/135-0253534-5189838" target="_blank" rel="noopener">biom Refillable Wipes Dispenser, Faded Rose, 8 Inch, Fits 60ct Refill Rolls | Re</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.99</span>
+      <span class="meta-rating">★★★★ <small>(30 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$10,994</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 89/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:89%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/biom-Refillable-Dispenser-Refill-dispenser/dp/B0HNWW2QM5/ref=zg_bsnr_g_baby-products_d_sccl_27/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="89">
+  <div class="card-rank">#28</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81qyctgWysL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/FIEMOL-Sleeping-Sleeves-Wearable-Blanket/dp/B0H2VYMJ5B/ref=zg_bsnr_g_baby-products_d_sccl_28/135-0253534-5189838" target="_blank" rel="noopener">FIEMOL Baby Sleep Sack 6-12 Months Fleece Long Sleeve 1.5 Tog 2-Way Zipper | Sof</a>
+    <div class="card-meta">
+      <span class="meta-price">$28.99</span>
+      <span class="meta-rating">★★★★ <small>(54 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$15,944</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 89/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:89%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/FIEMOL-Sleeping-Sleeves-Wearable-Blanket/dp/B0H2VYMJ5B/ref=zg_bsnr_g_baby-products_d_sccl_28/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+  </div>
+</div>
+
+<!-- TODOS LOS PRODUCTOS -->
+<div class="products-grid" id="products-grid">
+  
+<div class="product-card" data-category="bebe" data-score="71">
+  <div class="card-rank">#1</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61d+TQYIRzL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Momcozy-Wellness-Full-Surface-Hands-Free-Comfortable/dp/B0H834DZPF/ref=zg_bsnr_g_baby-products_d_sccl_1/135-0253534-5189838" target="_blank" rel="noopener">Momcozy Wellness Warm Wearable Breast Pump, 360° Full-Surface Heated Warmth | Lo</a>
+    <div class="card-meta">
+      <span class="meta-price">$189.99</span>
+      <span class="meta-rating">★★★★½ <small>(2,575 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~6,000 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$1,139,940</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 71/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:71%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~6,000 ventas/mes en Amazon USA. Producto muy competido en USA (2,575 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio elevado ($190). Segmento premium — mercado más reducido pero con mayor margen. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Momcozy-Wellness-Full-Surface-Hands-Free-Comfortable/dp/B0H834DZPF/ref=zg_bsnr_g_baby-products_d_sccl_1/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#2</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/5108p8PPNuL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Momcozy-Innovative-Capacity-Dispenser-Temperature/dp/B0CNP84VXZ/ref=zg_bsnr_g_baby-products_d_sccl_2/135-0253534-5189838" target="_blank" rel="noopener">Momcozy Baby Wipe Warmer, Innovative Spring Design,Large Capacity Dispenser | Wi</a>
+    <div class="card-meta">
+      <span class="meta-price">$39.99</span>
+      <span class="meta-rating">★★★★ <small>(5,122 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~3,500 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$139,965</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (5,122 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Momcozy-Innovative-Capacity-Dispenser-Temperature/dp/B0CNP84VXZ/ref=zg_bsnr_g_baby-products_d_sccl_2/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="84">
+  <div class="card-rank">#3</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61sNxtgVa1L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Momcozy-Electric-Aspirator-BreezyClearTM-Hospital-Grade/dp/B0GT4RKVK1/ref=zg_bsnr_g_baby-products_d_sccl_3/135-0253534-5189838" target="_blank" rel="noopener">Momcozy BreezyClear™ 2-in-1 Electric Nasal Aspirator for Baby with Spray | 4 Adj</a>
+    <div class="card-meta">
+      <span class="meta-price">$49.99</span>
+      <span class="meta-rating">★★★★ <small>(1,910 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~3,500 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$174,965</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 84/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:84%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~3,500 ventas/mes en Amazon USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Momcozy-Electric-Aspirator-BreezyClearTM-Hospital-Grade/dp/B0GT4RKVK1/ref=zg_bsnr_g_baby-products_d_sccl_3/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="90">
+  <div class="card-rank">#4</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61-ur1RuYeL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Diono-Backless-Lightweight-Portable-Washable/dp/B0HPT4NDZJ/ref=zg_bsnr_g_baby-products_d_sccl_4/135-0253534-5189838" target="_blank" rel="noopener">Diono Solana Lite Backless Booster Car Seat,Black Storm | Lightweight & Portable</a>
+    <div class="card-meta">
+      <span class="meta-price">$18.99</span>
+      <span class="meta-rating">★★★★½ <small>(1,143 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~2,200 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$41,778</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 90/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:90%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~2,200 ventas/mes en Amazon USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Diono-Backless-Lightweight-Portable-Washable/dp/B0HPT4NDZJ/ref=zg_bsnr_g_baby-products_d_sccl_4/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="88">
+  <div class="card-rank">#5</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71zIfbFWySL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Similac-Formula-Prebiotic-Development-Digestive/dp/B0HPVGBHRR/ref=zg_bsnr_g_baby-products_d_sccl_5/135-0253534-5189838" target="_blank" rel="noopener">Similac 360 Total Care Ready-to-Feed Baby Formula, 8-fl-oz Bottles, 24 pack | 5 </a>
+    <div class="card-meta">
+      <span class="meta-price">$79.96</span>
+      <span class="meta-rating">★★★★½ <small>(45 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~2,200 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$175,912</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 88/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:88%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~2,200 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio elevado ($80). Segmento premium — mercado más reducido pero con mayor margen. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Similac-Formula-Prebiotic-Development-Digestive/dp/B0HPVGBHRR/ref=zg_bsnr_g_baby-products_d_sccl_5/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#6</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81UrilXfLqL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Big-Dreams-Hypoallergenic-Dermatologist-Dispensing/dp/B0HCRX2Q2H/ref=zg_bsnr_g_baby-products_d_sccl_6/135-0253534-5189838" target="_blank" rel="noopener">Big Dreams Baby Wipes, Unscented Wipes, 3 Packs, 216 Wipes | 99% Water, Fragranc</a>
+    <div class="card-meta">
+      <span class="meta-price">$7.99</span>
+      <span class="meta-rating">★★★★½ <small>(86 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$11,186</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Big-Dreams-Hypoallergenic-Dermatologist-Dispensing/dp/B0HCRX2Q2H/ref=zg_bsnr_g_baby-products_d_sccl_6/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#7</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61FQJw1SrUL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Pedialyte-Electrolyte-Strawberry-electrolyte-doctor-recommended/dp/B0H37WDY8Z/ref=zg_bsnr_g_baby-products_d_sccl_7/135-0253534-5189838" target="_blank" rel="noopener">Pedialyte Electrolyte Powder Packets, Dye-Free Hydration Drink, 8 Pack | Grape, </a>
+    <div class="card-meta">
+      <span class="meta-price">$8.87</span>
+      <span class="meta-rating">★★★★½ <small>(48 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$12,418</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Pedialyte-Electrolyte-Strawberry-electrolyte-doctor-recommended/dp/B0H37WDY8Z/ref=zg_bsnr_g_baby-products_d_sccl_7/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#8</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61QTJiON8DL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Baseball/dp/B0HN4D29BH/ref=zg_bsnr_g_baby-products_d_sccl_8/135-0253534-5189838" target="_blank" rel="noopener">Baby Stocking Stuffers First Christmas Silicone Baby Baseball Glove Teether | Se</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(14 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$13,986</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Baseball/dp/B0HN4D29BH/ref=zg_bsnr_g_baby-products_d_sccl_8/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="76">
+  <div class="card-rank">#9</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81bjtGUF7AL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Cumbor-Hardware-Dual-Lock-Operation-Walk-Through/dp/B0HCY1RR17/ref=zg_bsnr_g_baby-products_d_sccl_9/135-0253534-5189838" target="_blank" rel="noopener">Cumbor 29.2–43" No Bottom Bar Baby Gate, Auto Close Dog Gate Indoor, White | Har</a>
+    <div class="card-meta">
+      <span class="meta-price">$79.98</span>
+      <span class="meta-rating">★★★★½ <small>(2,100 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$111,972</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 76/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:76%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (2,100 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio elevado ($80). Segmento premium — mercado más reducido pero con mayor margen. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Cumbor-Hardware-Dual-Lock-Operation-Walk-Through/dp/B0HCY1RR17/ref=zg_bsnr_g_baby-products_d_sccl_9/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="88">
+  <div class="card-rank">#10</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71XOsMFjCiL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Big-Dreams-Ultra-Comfy-Protection-Hypoallergenic/dp/B0H4232TC4/ref=zg_bsnr_g_baby-products_d_sccl_10/135-0253534-5189838" target="_blank" rel="noopener">Big Dreams Baby Diapers, Size 7, 40 Count | Ultra-Comfy Dreamy Feel, Wonder Dry </a>
+    <div class="card-meta">
+      <span class="meta-price">$24.99</span>
+      <span class="meta-rating">★★★★ <small>(274 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$34,986</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 88/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:88%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Big-Dreams-Ultra-Comfy-Protection-Hypoallergenic/dp/B0H4232TC4/ref=zg_bsnr_g_baby-products_d_sccl_10/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#11</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71sFw9pSVuL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Stroller-Food-Grade-No%E2%80%91Tangle-Withstands-Adjustable/dp/B0H6DJRFZM/ref=zg_bsnr_g_baby-products_d_sccl_11/135-0253534-5189838" target="_blank" rel="noopener">Toy Straps for Baby, 5 Straps + 1 Bottle Holder, Stroller Travel High Chair | Fo</a>
+    <div class="card-meta">
+      <span class="meta-price">$8.99</span>
+      <span class="meta-rating">★★★★½ <small>(90 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$7,642</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Stroller-Food-Grade-No%E2%80%91Tangle-Withstands-Adjustable/dp/B0H6DJRFZM/ref=zg_bsnr_g_baby-products_d_sccl_11/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="75">
+  <div class="card-rank">#12</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71PwlhmB8rL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/eufy-Wearable-Charging-VibraPump-Double-Sealed/dp/B0HFK3GXZK/ref=zg_bsnr_g_baby-products_d_sccl_12/135-0253534-5189838" target="_blank" rel="noopener">eufy Heated Massage Wearable Breast Pump S2 Pro, Charging Case | HeatFlow 2.0, V</a>
+    <div class="card-meta">
+      <span class="meta-price">$359.99</span>
+      <span class="meta-rating">★★★★ <small>(43 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$305,992</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 75/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:75%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio elevado ($360). Segmento premium — mercado más reducido pero con mayor margen. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/eufy-Wearable-Charging-VibraPump-Double-Sealed/dp/B0HFK3GXZK/ref=zg_bsnr_g_baby-products_d_sccl_12/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="75">
+  <div class="card-rank">#13</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/6173MO7yylL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Golf-Themed/dp/B0HN7BM5D9/ref=zg_bsnr_g_baby-products_d_sccl_13/135-0253534-5189838" target="_blank" rel="noopener">Baby Stocking Stuffers First Christmas Silicone Golf-Themed Baby Teether | Senso</a>
+    <div class="card-meta">
+      <span class="meta-price">$12.99</span>
+      <span class="meta-rating">— <small>(0 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$11,042</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 75/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:75%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Stocking-Stuffers-Christmas-Silicone-Golf-Themed/dp/B0HN7BM5D9/ref=zg_bsnr_g_baby-products_d_sccl_13/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#14</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/715KmdTY4iL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/NumNum-Penguin-Teether/dp/B0GGV99DYT/ref=zg_bsnr_g_baby-products_d_sccl_14/135-0253534-5189838" target="_blank" rel="noopener">NumNum
+Penguin
+Baby
+Teething
+Toys,
+Easy
+Grip
+Sensory
+Silicone
+Teether
+2M+ | Food</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(18 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$8,492</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/NumNum-Penguin-Teether/dp/B0GGV99DYT/ref=zg_bsnr_g_baby-products_d_sccl_14/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="81">
+  <div class="card-rank">#15</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/610+ydsPxAL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Munchkin-Miracle-Toddlers-Spill-proof-spoutless/dp/B0HH93R3ZL/ref=zg_bsnr_g_baby-products_d_sccl_15/135-0253534-5189838" target="_blank" rel="noopener">Munchkin Miracle 360 Sippy Cup for Toddlers, 10oz, 2 Pack, Blue/Yellow | Spill-p</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.82</span>
+      <span class="meta-rating">★★★★½ <small>(69 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$8,347</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Munchkin-Miracle-Toddlers-Spill-proof-spoutless/dp/B0HH93R3ZL/ref=zg_bsnr_g_baby-products_d_sccl_15/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="79">
+  <div class="card-rank">#16</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71F8aemUHVL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Teething-Silicone-Teether-Dishwasher-Multi-Texture/dp/B0HC2DZ183/ref=zg_bsnr_g_baby-products_d_sccl_16/135-0253534-5189838" target="_blank" rel="noopener">Elk Baby Teething Toy with Rattle 3-12 Months, Silicone Teething Mitten | BPA Fr</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(41 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$8,492</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 79/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:79%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Teething-Silicone-Teether-Dishwasher-Multi-Texture/dp/B0HC2DZ183/ref=zg_bsnr_g_baby-products_d_sccl_16/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="87">
+  <div class="card-rank">#17</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/617DUOmzn+L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/XYLOVENT-Sitting-Thermometer-Opening-Toddler/dp/B0HDPH1XBP/ref=zg_bsnr_g_baby-products_d_sccl_17/135-0253534-5189838" target="_blank" rel="noopener">XYLOVENT Baby Bath Seat for Babies Sitting Up with Thermometer Back Hollow | Ope</a>
+    <div class="card-meta">
+      <span class="meta-price">$48.99</span>
+      <span class="meta-rating">★★★★½ <small>(54 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$41,642</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 87/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:87%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/XYLOVENT-Sitting-Thermometer-Opening-Toddler/dp/B0HDPH1XBP/ref=zg_bsnr_g_baby-products_d_sccl_17/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="79">
+  <div class="card-rank">#18</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71fnTnJaUXL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Teething-Silicone-Teether-Dinosaur-Shaped-Multi-Textures/dp/B0HFC7S1FX/ref=zg_bsnr_g_baby-products_d_sccl_18/135-0253534-5189838" target="_blank" rel="noopener">2-in-1 Baby Teething Rattle Toys 3-6 6-12 Months, BPA Free Silicone Teether | Di</a>
+    <div class="card-meta">
+      <span class="meta-price">$12.99</span>
+      <span class="meta-rating">★★★★½ <small>(31 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$11,042</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 79/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:79%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Teething-Silicone-Teether-Dinosaur-Shaped-Multi-Textures/dp/B0HFC7S1FX/ref=zg_bsnr_g_baby-products_d_sccl_18/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="89">
+  <div class="card-rank">#19</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71MAnBIC6ZL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/SQEQE-Soother-Breathing-Newborns-Soothing/dp/B0H98Q7NNP/ref=zg_bsnr_g_baby-products_d_sccl_19/135-0253534-5189838" target="_blank" rel="noopener">SQEQE Baby Sleep Soother Otter, Breathing Stuffed Animal with Sound & Light | Ba</a>
+    <div class="card-meta">
+      <span class="meta-price">$27.54</span>
+      <span class="meta-rating">★★★★ <small>(32 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$23,409</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 89/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:89%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/SQEQE-Soother-Breathing-Newborns-Soothing/dp/B0H98Q7NNP/ref=zg_bsnr_g_baby-products_d_sccl_19/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="91">
+  <div class="card-rank">#20</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/615ciqtwbBL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/GORILLA-GRIP-Car-Seat-Travel-Bag/dp/B0GZ8G318D/ref=zg_bsnr_g_baby-products_d_sccl_20/135-0253534-5189838" target="_blank" rel="noopener">GORILLA GRIP Padded Car Seat Travel Bag for Airplane, Universal Fit, Black | Tea</a>
+    <div class="card-meta">
+      <span class="meta-price">$28.99</span>
+      <span class="meta-rating">★★★★½ <small>(18 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$24,642</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 91/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:91%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/GORILLA-GRIP-Car-Seat-Travel-Bag/dp/B0GZ8G318D/ref=zg_bsnr_g_baby-products_d_sccl_20/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="79">
+  <div class="card-rank">#21</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71bICjbVXqL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Christmas-Stocking-Textured-Teething-Stuffers/dp/B0HMQKSVTF/ref=zg_bsnr_g_baby-products_d_sccl_21/135-0253534-5189838" target="_blank" rel="noopener">Christmas Baby Teether, Christmas Stocking & Gift Textured Teething Toys | Stock</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(35 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$5,494</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 79/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:79%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Christmas-Stocking-Textured-Teething-Stuffers/dp/B0HMQKSVTF/ref=zg_bsnr_g_baby-products_d_sccl_21/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="85">
+  <div class="card-rank">#22</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61TvNVDoUyL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Stuffed-Organizer-Capacity-Playroom-Bedroom-54-3/dp/B0F8HD3HJF/ref=zg_bsnr_g_baby-products_d_sccl_22/135-0253534-5189838" target="_blank" rel="noopener">Stuffed Animal Storage, Wood Stuffed Animal Zoo Storage with Brake Wheels, Space</a>
+    <div class="card-meta">
+      <span class="meta-price">$31.99</span>
+      <span class="meta-rating">★★★★½ <small>(674 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$17,594</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 85/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:85%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Stuffed-Organizer-Capacity-Playroom-Bedroom-54-3/dp/B0F8HD3HJF/ref=zg_bsnr_g_baby-products_d_sccl_22/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="85">
+  <div class="card-rank">#23</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/9192XyWB8bL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Unnivoll-Muslin-Cloths-Burping-Absorbent/dp/B0C6KNHFP3/ref=zg_bsnr_g_baby-products_d_sccl_23/135-0253534-5189838" target="_blank" rel="noopener">Unnivoll Muslin Burp Cloths for Baby 100% Cotton Burping Cloths for Boys Girls L</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.99</span>
+      <span class="meta-rating">★★★★½ <small>(1,959 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$10,994</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 85/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:85%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Unnivoll-Muslin-Cloths-Burping-Absorbent/dp/B0C6KNHFP3/ref=zg_bsnr_g_baby-products_d_sccl_23/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="79">
+  <div class="card-rank">#24</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71oPiMQITqL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Teething-Silicone-Dinosaur-Shaped-Multi-Textured-BPA-Free/dp/B0HFC628CC/ref=zg_bsnr_g_baby-products_d_sccl_24/135-0253534-5189838" target="_blank" rel="noopener">2 In 1 Baby Teething Toys 3-6 6-12 Months, Silicone Teether Toy with Rattle | Cu</a>
+    <div class="card-meta">
+      <span class="meta-price">$12.99</span>
+      <span class="meta-rating">★★★★½ <small>(25 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$7,144</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 79/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:79%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Teething-Silicone-Dinosaur-Shaped-Multi-Textured-BPA-Free/dp/B0HFC628CC/ref=zg_bsnr_g_baby-products_d_sccl_24/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="79">
+  <div class="card-rank">#25</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71k3yMW6XXL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Teething-Silicone-Multi-Textures-Dishwasher-Newborns/dp/B0HHQJ6VBX/ref=zg_bsnr_g_baby-products_d_sccl_25/135-0253534-5189838" target="_blank" rel="noopener">2 Pack Remote & Phone Teething Toys for 3-6 6-12 Months, BPA Free Silicone | Mul</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★★ <small>(31 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$5,494</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 79/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:79%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Teething-Silicone-Multi-Textures-Dishwasher-Newborns/dp/B0HHQJ6VBX/ref=zg_bsnr_g_baby-products_d_sccl_25/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="77">
+  <div class="card-rank">#26</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71TDRtFLnNL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Personalized-Receiving-Newborns-Handmade-Essentials/dp/B0HKSKR9G5/ref=zg_bsnr_g_baby-products_d_sccl_26/135-0253534-5189838" target="_blank" rel="noopener">Personalized Baby Blanket for Boys Girls, Custom Name Swaddle Blanket, Soft Rece</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★ <small>(27 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$5,494</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 77/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:77%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Personalized-Receiving-Newborns-Handmade-Essentials/dp/B0HKSKR9G5/ref=zg_bsnr_g_baby-products_d_sccl_26/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="89">
+  <div class="card-rank">#27</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/51DtePTKKRL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/biom-Refillable-Dispenser-Refill-dispenser/dp/B0HNWW2QM5/ref=zg_bsnr_g_baby-products_d_sccl_27/135-0253534-5189838" target="_blank" rel="noopener">biom Refillable Wipes Dispenser, Faded Rose, 8 Inch, Fits 60ct Refill Rolls | Re</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.99</span>
+      <span class="meta-rating">★★★★ <small>(30 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$10,994</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 89/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:89%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/biom-Refillable-Dispenser-Refill-dispenser/dp/B0HNWW2QM5/ref=zg_bsnr_g_baby-products_d_sccl_27/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="89">
+  <div class="card-rank">#28</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81qyctgWysL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/FIEMOL-Sleeping-Sleeves-Wearable-Blanket/dp/B0H2VYMJ5B/ref=zg_bsnr_g_baby-products_d_sccl_28/135-0253534-5189838" target="_blank" rel="noopener">FIEMOL Baby Sleep Sack 6-12 Months Fleece Long Sleeve 1.5 Tog 2-Way Zipper | Sof</a>
+    <div class="card-meta">
+      <span class="meta-price">$28.99</span>
+      <span class="meta-rating">★★★★ <small>(54 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$15,944</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#2e7d32">🟢 89/100 — ALTO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:89%;background:#2e7d32"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/FIEMOL-Sleeping-Sleeves-Wearable-Blanket/dp/B0H2VYMJ5B/ref=zg_bsnr_g_baby-products_d_sccl_28/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="76">
+  <div class="card-rank">#29</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61TcP-i7NIL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Teething-Silicone-Teether-Months-Sensory/dp/B0GYN8ZXV1/ref=zg_bsnr_g_baby-products_d_sccl_29/135-0253534-5189838" target="_blank" rel="noopener">Baby Stocking Stuffers First Christmas Silicone Corn Baby Teether Toy | Sensory </a>
+    <div class="card-meta">
+      <span class="meta-price">$7.99</span>
+      <span class="meta-rating">★★★★½ <small>(192 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$4,394</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 76/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:76%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Teething-Silicone-Teether-Months-Sensory/dp/B0GYN8ZXV1/ref=zg_bsnr_g_baby-products_d_sccl_29/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="bebe" data-score="82">
+  <div class="card-rank">#30</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71GcOiIAkEL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#00838f20;color:#00838f">
+      👶 Accesorios Bebé
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Portable-Nutrients-Preserved-Capacity-Long-Lasting/dp/B0HLP4ZRTG/ref=zg_bsnr_g_baby-products_d_sccl_30/135-0253534-5189838" target="_blank" rel="noopener">Portable Bottle Warmer, Fast Heating Baby Milk Warmer Dual Modes for Water & Bre</a>
+    <div class="card-meta">
+      <span class="meta-price">$44.09</span>
+      <span class="meta-rating">★★★★ <small>(290 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$24,250</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 82/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:82%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta tasa de natalidad y padres jóvenes digitalizados. Compra emocional — el precio no es barrera para la seguridad del bebé.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Portable-Nutrients-Preserved-Capacity-Long-Lasting/dp/B0HLP4ZRTG/ref=zg_bsnr_g_baby-products_d_sccl_30/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="80">
+  <div class="card-rank">#1</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61PxlVyu8NL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Miracase-Silicone-Compatible-Shockproof-Protection/dp/B0HCYX8QBJ/ref=zg_bsnr_g_wireless_d_sccl_1/135-0253534-5189838" target="_blank" rel="noopener">Miracase Silicone & Magnetic for iPhone 18 Pro Max Case, Burgundy | Compatible w</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.79</span>
+      <span class="meta-rating">★★★★ <small>(86,567 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~6,000 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$118,740</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 80/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:80%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~6,000 ventas/mes en Amazon USA. Producto muy competido en USA (86,567 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Miracase-Silicone-Compatible-Shockproof-Protection/dp/B0HCYX8QBJ/ref=zg_bsnr_g_wireless_d_sccl_1/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="70">
+  <div class="card-rank">#2</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/612y09a1duL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Charger-Charging-iPhones-Tablets-Android/dp/B0HHJLK7RY/ref=zg_bsnr_g_wireless_d_sccl_2/135-0253534-5189838" target="_blank" rel="noopener">6.6FT iPhone 18 17 16 15 Charger Fast Charging 2-Pack USB C Charger Block | for </a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(49,487 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~3,500 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$34,965</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 70/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:70%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (49,487 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Charger-Charging-iPhones-Tablets-Android/dp/B0HHJLK7RY/ref=zg_bsnr_g_wireless_d_sccl_2/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="80">
+  <div class="card-rank">#3</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71hDOHn7KkL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Magnetic-Protection-Compatible-Translucent-Shockproof/dp/B0HGQK86HR/ref=zg_bsnr_g_wireless_d_sccl_3/135-0253534-5189838" target="_blank" rel="noopener">Magnetic for iPhone Duo Case Heavy Duty Protection Black | Compatible with MagSa</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.98</span>
+      <span class="meta-rating">★★★★ <small>(17,668 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~3,500 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$69,930</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 80/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:80%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (17,668 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Magnetic-Protection-Compatible-Translucent-Shockproof/dp/B0HGQK86HR/ref=zg_bsnr_g_wireless_d_sccl_3/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="82">
+  <div class="card-rank">#4</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71Z9+2mPZVL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/SuydanBox-Protector-Protection-Shockproof-Protective/dp/B0HJZRY785/ref=zg_bsnr_g_wireless_d_sccl_4/135-0253534-5189838" target="_blank" rel="noopener">SuydanBox Magnetic for iPhone 18 Pro Max/17 Pro Max Case Silicone, Burgundy | Fi</a>
+    <div class="card-meta">
+      <span class="meta-price">$16.98</span>
+      <span class="meta-rating">★★★★½ <small>(30,765 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~2,200 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$37,356</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 82/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:82%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~2,200 ventas/mes en Amazon USA. Producto muy competido en USA (30,765 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/SuydanBox-Protector-Protection-Shockproof-Protective/dp/B0HJZRY785/ref=zg_bsnr_g_wireless_d_sccl_4/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="73">
+  <div class="card-rank">#5</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71PfoOi0WnL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/DuiDuiQ-Aesthetic-Dual-layer-Shockproof-Protective/dp/B0HFMV9KL6/ref=zg_bsnr_g_wireless_d_sccl_5/135-0253534-5189838" target="_blank" rel="noopener">DuiDuiQ Polka Dot Pattern Phone Case for iPhone 16 6.1", Wine | Cute Aesthetic C</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(582 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~2,200 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$21,978</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 73/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:73%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Producto muy validado con ~2,200 ventas/mes en Amazon USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/DuiDuiQ-Aesthetic-Dual-layer-Shockproof-Protective/dp/B0HFMV9KL6/ref=zg_bsnr_g_wireless_d_sccl_5/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="77">
+  <div class="card-rank">#6</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61kfAboGr+L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Installation/dp/B0H9WVMZJ3/ref=zg_bsnr_g_wireless_d_sccl_6/135-0253534-5189838" target="_blank" rel="noopener">UNBREAKcable 2-Pack Screen Protector for iPhone 18 Pro Max Tempered Glass | Mili</a>
+    <div class="card-meta">
+      <span class="meta-price">$15.29</span>
+      <span class="meta-rating">★★★★ <small>(41,482 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$21,406</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 77/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:77%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (41,482 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Installation/dp/B0H9WVMZJ3/ref=zg_bsnr_g_wireless_d_sccl_6/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="67">
+  <div class="card-rank">#7</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61jlD8Dho0L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/ORNARTO-Silicone-Shockproof-Anti-Scratch-Microfiber/dp/B0H5W6C4GJ/ref=zg_bsnr_g_wireless_d_sccl_7/135-0253534-5189838" target="_blank" rel="noopener">ORNARTO for iPhone 18 Pro Max Case, Liquid Silicone, Chalk Pink | 4-Layer Liquid</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(161,552 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$13,986</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 67/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:67%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (161,552 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/ORNARTO-Silicone-Shockproof-Anti-Scratch-Microfiber/dp/B0H5W6C4GJ/ref=zg_bsnr_g_wireless_d_sccl_7/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="65">
+  <div class="card-rank">#8</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71Nht+GIOrL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/TZGZT-iPhone-Pro-Max-Industrial%E2%80%91Grade/dp/B0H88DCWJL/ref=zg_bsnr_g_wireless_d_sccl_8/135-0253534-5189838" target="_blank" rel="noopener">TZGZT Privacy Screen Protector+Camera Lens Protector for iPhone 18 Pro Max | 2+2</a>
+    <div class="card-meta">
+      <span class="meta-price">$5.29</span>
+      <span class="meta-rating">★★★★ <small>(6,103 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$7,406</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 65/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:65%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (6,103 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/TZGZT-iPhone-Pro-Max-Industrial%E2%80%91Grade/dp/B0H88DCWJL/ref=zg_bsnr_g_wireless_d_sccl_8/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="67">
+  <div class="card-rank">#9</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71TvkSedw8L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/JETech-Protector-Installation-Resistant-Anti-Fingerprint/dp/B0HBVV6JV1/ref=zg_bsnr_g_wireless_d_sccl_9/135-0253534-5189838" target="_blank" rel="noopener">JETech for iPhone 18 Pro Max Privacy Screen Protector, 2-Pack | Anti-Spy, 9H+ Te</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(222,372 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$13,986</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 67/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:67%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (222,372 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/JETech-Protector-Installation-Resistant-Anti-Fingerprint/dp/B0HBVV6JV1/ref=zg_bsnr_g_wireless_d_sccl_9/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="79">
+  <div class="card-rank">#10</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71h7IkWXB1L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/iPhone-Pro-Max-6-9-Shatterproof/dp/B0HF851VYH/ref=zg_bsnr_g_wireless_d_sccl_10/135-0253534-5189838" target="_blank" rel="noopener">EZ-GLAZ-4
+Pack
+for
+iPhone
+18
+Pro
+Max
+Screen
+Protector
+(6.9")
+HD
+Clear | 12FT Mil</a>
+    <div class="card-meta">
+      <span class="meta-price">$24.99</span>
+      <span class="meta-rating">★★★★½ <small>(8,221 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~1,400 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$34,986</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 79/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:79%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (8,221 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/iPhone-Pro-Max-6-9-Shatterproof/dp/B0HF851VYH/ref=zg_bsnr_g_wireless_d_sccl_10/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="67">
+  <div class="card-rank">#11</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71DxanDiqUL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Ferilinso-iPhone-Pro-Max-Shatterproof/dp/B0HB5FPY3B/ref=zg_bsnr_g_wireless_d_sccl_11/135-0253534-5189838" target="_blank" rel="noopener">Ferilinso Privacy Screen Protector for iPhone 18 Pro Max, Tempered Glass | 3+3 P</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.95</span>
+      <span class="meta-rating">★★★★½ <small>(81,584 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$8,458</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 67/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:67%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (81,584 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Ferilinso-iPhone-Pro-Max-Shatterproof/dp/B0HB5FPY3B/ref=zg_bsnr_g_wireless_d_sccl_11/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="65">
+  <div class="card-rank">#12</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71LdFvMGs5L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Ferilinso-iPhone-Duo-Military-Grade-Shatterproof/dp/B0HCJMYF6T/ref=zg_bsnr_g_wireless_d_sccl_12/135-0253534-5189838" target="_blank" rel="noopener">Ferilinso Privacy Screen Protector + Camera Lens Protector for iPhone Duo | 2+2 </a>
+    <div class="card-meta">
+      <span class="meta-price">$8.89</span>
+      <span class="meta-rating">★★★★ <small>(229,987 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$7,557</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 65/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:65%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (229,987 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Ferilinso-iPhone-Duo-Military-Grade-Shatterproof/dp/B0HCJMYF6T/ref=zg_bsnr_g_wireless_d_sccl_12/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="67">
+  <div class="card-rank">#13</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81URQctLwVL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Temdan-Compatible-Anti-Yellowing-Military-Grade-Protection/dp/B0HGXC1M27/ref=zg_bsnr_g_wireless_d_sccl_13/135-0253534-5189838" target="_blank" rel="noopener">Temdan Magnetic for iPhone Duo Case, Compatible with Magsafe, Clear | Anti-Yello</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★½ <small>(22,793 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$8,492</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 67/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:67%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (22,793 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Temdan-Compatible-Anti-Yellowing-Military-Grade-Protection/dp/B0HGXC1M27/ref=zg_bsnr_g_wireless_d_sccl_13/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="78">
+  <div class="card-rank">#14</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81X9NUcQi0L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Apple-iPhone-TechWoven-Case-MagSafe/dp/B0HJBHCSHY/ref=zg_bsnr_g_wireless_d_sccl_14/135-0253534-5189838" target="_blank" rel="noopener">Apple iPhone 18 Pro Max TechWoven Case with MagSafe – Black ​​​​​​​ | Lightweigh</a>
+    <div class="card-meta">
+      <span class="meta-price">$44.99</span>
+      <span class="meta-rating">★★★★½ <small>(1,629 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$38,242</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 78/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:78%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Apple-iPhone-TechWoven-Case-MagSafe/dp/B0HJBHCSHY/ref=zg_bsnr_g_wireless_d_sccl_14/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="82">
+  <div class="card-rank">#15</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71gM5UCCB1L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Anker-Nano-Charger-Neo-Dynamic/dp/B0H7BYWCNG/ref=zg_bsnr_g_wireless_d_sccl_15/135-0253534-5189838" target="_blank" rel="noopener">Anker Nano Charger Neo, Dynamic 45W - 65W USB C Charger Block with 65W Max | Coo</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.99</span>
+      <span class="meta-rating">★★★★½ <small>(612 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$16,992</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 82/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:82%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Anker-Nano-Charger-Neo-Dynamic/dp/B0H7BYWCNG/ref=zg_bsnr_g_wireless_d_sccl_15/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="62">
+  <div class="card-rank">#16</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61fLnuU-3iL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/ANKER-10000mAh-Magnetic-Portable-Charger/dp/B0GVYMQ3GT/ref=zg_bsnr_g_wireless_d_sccl_16/135-0253534-5189838" target="_blank" rel="noopener">Anker MagGo 2 Pro Power Bank, Qi2.2 25W 10000mAh Magnetic Portable Charger | Mag</a>
+    <div class="card-meta">
+      <span class="meta-price">$92.99</span>
+      <span class="meta-rating">★★★★ <small>(1,280 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$79,042</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 62/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:62%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio elevado ($93). Segmento premium — mercado más reducido pero con mayor margen. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/ANKER-10000mAh-Magnetic-Portable-Charger/dp/B0GVYMQ3GT/ref=zg_bsnr_g_wireless_d_sccl_16/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="73">
+  <div class="card-rank">#17</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61ufhswY9EL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Magsafe-Portable-Charger-5000mAh-Magnetic/dp/B0HMKPPM6V/ref=zg_bsnr_g_wireless_d_sccl_17/135-0253534-5189838" target="_blank" rel="noopener">for Magsafe Portable Charger,5000mAh Slim Magnetic Power Bank for iPhone 18 | Tr</a>
+    <div class="card-meta">
+      <span class="meta-price">$35.47</span>
+      <span class="meta-rating">★★★★½ <small>(2,689 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$30,150</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 73/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:73%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (2,689 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Magsafe-Portable-Charger-5000mAh-Magnetic/dp/B0HMKPPM6V/ref=zg_bsnr_g_wireless_d_sccl_17/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="75">
+  <div class="card-rank">#18</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71U4o8wvc3L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Diaclara-Anti%E2%80%91Scratch-Touch%E2%80%91Sensitive-Dual%E2%80%91Layer-Protection/dp/B0HCY3CFR8/ref=zg_bsnr_g_wireless_d_sccl_18/135-0253534-5189838" target="_blank" rel="noopener">Diaclara Magnetic & Screen Protector for iPhone 18 Pro Max Case Burgundy | Fit f</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.79</span>
+      <span class="meta-rating">★★★★ <small>(66,010 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$16,822</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 75/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:75%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (66,010 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Diaclara-Anti%E2%80%91Scratch-Touch%E2%80%91Sensitive-Dual%E2%80%91Layer-Protection/dp/B0HCY3CFR8/ref=zg_bsnr_g_wireless_d_sccl_18/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="75">
+  <div class="card-rank">#19</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71pKLbNQYWL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Anti-Scratch/dp/B0HB3MWXVN/ref=zg_bsnr_g_wireless_d_sccl_19/135-0253534-5189838" target="_blank" rel="noopener">UNBREAKcable Privacy Screen Protector for iPhone 18 Pro Max, 2-Pack | True 28° A</a>
+    <div class="card-meta">
+      <span class="meta-price">$19.79</span>
+      <span class="meta-rating">★★★★ <small>(36,534 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$16,822</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 75/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:75%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (36,534 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/UNBREAKcable-Protector-Shatterproof-Bubble-Free-Anti-Scratch/dp/B0HB3MWXVN/ref=zg_bsnr_g_wireless_d_sccl_19/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="63">
+  <div class="card-rank">#20</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81xxbgW372L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Goton-Protector-Compatible-Invisible-Shockproof/dp/B0HF7Q2PF1/ref=zg_bsnr_g_wireless_d_sccl_20/135-0253534-5189838" target="_blank" rel="noopener">Goton 3 in 1 for iPhone 18 Pro Max Case with Privacy Screen Protector | Glass Ca</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.99</span>
+      <span class="meta-rating">★★★★ <small>(3,788 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~850 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$8,492</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 63/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:63%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (3,788 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Goton-Protector-Compatible-Invisible-Shockproof/dp/B0HF7Q2PF1/ref=zg_bsnr_g_wireless_d_sccl_20/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="63">
+  <div class="card-rank">#21</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71w66IhYqTL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/WSKEN-iPhone-18-Camera-Protector/dp/B0HD74J9KB/ref=zg_bsnr_g_wireless_d_sccl_21/135-0253534-5189838" target="_blank" rel="noopener">WSKEN for iPhone 18 Pro Camera Lens Protector - Military Grade Design | Strong A</a>
+    <div class="card-meta">
+      <span class="meta-price">$13.49</span>
+      <span class="meta-rating">★★★★ <small>(3,417 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$7,420</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 63/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:63%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (3,417 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/WSKEN-iPhone-18-Camera-Protector/dp/B0HD74J9KB/ref=zg_bsnr_g_wireless_d_sccl_21/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="65">
+  <div class="card-rank">#22</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/715oqAl-chL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Vooii-Compatible-Protection-Soft-Touch-Microfiber/dp/B0HC3CW1BG/ref=zg_bsnr_g_wireless_d_sccl_22/135-0253534-5189838" target="_blank" rel="noopener">Vooii for iPhone 18 Pro Max Case, Liquid Silicone, Compatible with MagSafe | Bur</a>
+    <div class="card-meta">
+      <span class="meta-price">$13.98</span>
+      <span class="meta-rating">★★★★½ <small>(35,879 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$7,689</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 65/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:65%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (35,879 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Vooii-Compatible-Protection-Soft-Touch-Microfiber/dp/B0HC3CW1BG/ref=zg_bsnr_g_wireless_d_sccl_22/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="81">
+  <div class="card-rank">#23</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61t+VwtaRzL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/OtterBox-iPhone-Lumen-Case-Built/dp/B0H777PCPB/ref=zg_bsnr_g_wireless_d_sccl_23/135-0253534-5189838" target="_blank" rel="noopener">OtterBox iPhone 18/17 Pro Lumen Series Case - Clear | Minimalist iPhone Case, Cr</a>
+    <div class="card-meta">
+      <span class="meta-price">$34.99</span>
+      <span class="meta-rating">★★★★ <small>(401 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$19,244</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 81/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:81%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/OtterBox-iPhone-Lumen-Case-Built/dp/B0H777PCPB/ref=zg_bsnr_g_wireless_d_sccl_23/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="77">
+  <div class="card-rank">#24</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/81qGw-H647L._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/TORRAS-iPhone-Protection-Protective-Translucent/dp/B0H5WCM36M/ref=zg_bsnr_g_wireless_d_sccl_24/135-0253534-5189838" target="_blank" rel="noopener">TORRAS for iPhone 18 Pro Case with MagSafe, 4X Mil-Grade Protection, Black | Cam</a>
+    <div class="card-meta">
+      <span class="meta-price">$23.39</span>
+      <span class="meta-rating">★★★★½ <small>(11,834 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$12,864</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 77/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:77%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (11,834 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/TORRAS-iPhone-Protection-Protective-Translucent/dp/B0H5WCM36M/ref=zg_bsnr_g_wireless_d_sccl_24/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="70">
+  <div class="card-rank">#25</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61fvCZcdXhL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Distraction-Blocker-iPhone-Android-Improve/dp/B0H27K9CYD/ref=zg_bsnr_g_wireless_d_sccl_25/135-0253534-5189838" target="_blank" rel="noopener">Brick Phone Distraction Blocker for iPhone & Android App & Screen Time Lock | Re</a>
+    <div class="card-meta">
+      <span class="meta-price">$71.00</span>
+      <span class="meta-rating">★★★★ <small>(562 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$39,050</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 70/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:70%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio elevado ($71). Segmento premium — mercado más reducido pero con mayor margen. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Distraction-Blocker-iPhone-Android-Improve/dp/B0H27K9CYD/ref=zg_bsnr_g_wireless_d_sccl_25/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="71">
+  <div class="card-rank">#26</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71mdEH0KRJL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/ESR-Long-Lasting-Anti-Yellowing-Protection-Compatible/dp/B0HGFL7YZ5/ref=zg_bsnr_g_wireless_d_sccl_26/135-0253534-5189838" target="_blank" rel="noopener">ESR Classic Hybrid for iPhone Duo Case with Flex Stand, Clear Black | Long-Lasti</a>
+    <div class="card-meta">
+      <span class="meta-price">$44.99</span>
+      <span class="meta-rating">★★★★ <small>(38,770 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$24,744</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 71/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:71%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (38,770 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/ESR-Long-Lasting-Anti-Yellowing-Protection-Compatible/dp/B0HGFL7YZ5/ref=zg_bsnr_g_wireless_d_sccl_26/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="77">
+  <div class="card-rank">#27</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/61gIgRfdabL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/Symcele-Compatible-Protection-Shockproof-Translucent/dp/B0HL897G98/ref=zg_bsnr_g_wireless_d_sccl_27/135-0253534-5189838" target="_blank" rel="noopener">Symcele Magnetic for iPhone 18 Pro Case,Compatible with MagSafe, Burgundy | Full</a>
+    <div class="card-meta">
+      <span class="meta-price">$16.99</span>
+      <span class="meta-rating">★★★★½ <small>(3,533 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$9,344</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 77/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:77%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (3,533 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/Symcele-Compatible-Protection-Shockproof-Translucent/dp/B0HL897G98/ref=zg_bsnr_g_wireless_d_sccl_27/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="74">
+  <div class="card-rank">#28</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71iLtgG-xTL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/PopSockets-Low-Pro-Profile-Ultra-Slim-Pocketable/dp/B0H74PY2DB/ref=zg_bsnr_g_wireless_d_sccl_28/135-0253534-5189838" target="_blank" rel="noopener">PopSockets Low-Pro Grip for MagSafe, Thin Profile- Black | Ultra-Slim Phone Grip</a>
+    <div class="card-meta">
+      <span class="meta-price">$39.99</span>
+      <span class="meta-rating">★★★½ <small>(588 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$21,994</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 74/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:74%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/PopSockets-Low-Pro-Profile-Ultra-Slim-Pocketable/dp/B0H74PY2DB/ref=zg_bsnr_g_wireless_d_sccl_28/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="71">
+  <div class="card-rank">#29</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71F5MZuYXWL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/COFFKER-Case-Compatible-Silicone-Anti-Scratch/dp/B0H93N6JYM/ref=zg_bsnr_g_wireless_d_sccl_29/135-0253534-5189838" target="_blank" rel="noopener">COFFKER Magnetic for iPhone 18 Pro Max /17 Pro Max Case, Wine Red | Compatible w</a>
+    <div class="card-meta">
+      <span class="meta-price">$8.90</span>
+      <span class="meta-rating">★★★★½ <small>(472 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$4,895</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#e65100">🟡 71/100 — MEDIO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:71%;background:#e65100"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/COFFKER-Case-Compatible-Silicone-Anti-Scratch/dp/B0H93N6JYM/ref=zg_bsnr_g_wireless_d_sccl_29/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+<div class="product-card" data-category="tech" data-score="65">
+  <div class="card-rank">#30</div>
+  <div class="card-image-wrap">
+    <img class="card-image" src="https://images-na.ssl-images-amazon.com/images/I/71vYzvBT-oL._AC_UL300_SR300,200_.jpg" alt="product" loading="lazy">
+  </div>
+  <div class="card-body">
+    <div class="card-cat-badge" style="background:#37474f20;color:#37474f">
+      📱 Tech Lifestyle
+    </div>
+    <a class="card-title" href="https://www.amazon.com/SPIDERCASE-Protection-Translucent-Shockproof-Anti-Fingerprint/dp/B0H5C719C8/ref=zg_bsnr_g_wireless_d_sccl_30/135-0253534-5189838" target="_blank" rel="noopener">SPIDERCASE Magnetic for Google Pixel 11 Pro Case, Black | Military Grade Drop Pr</a>
+    <div class="card-meta">
+      <span class="meta-price">$9.98</span>
+      <span class="meta-rating">★★★★½ <small>(12,531 reseñas)</small></span>
+    </div>
+
+    <div class="sales-highlight">
+      <div class="sales-item">
+        <div class="sales-label">📈 Ventas est./mes (BSR)</div>
+        <div class="sales-value">~550 uds</div>
+      </div>
+      <div class="sales-divider"></div>
+      <div class="sales-item">
+        <div class="sales-label">💵 Revenue est./mes</div>
+        <div class="sales-value">$5,489</div>
+      </div>
+    </div>
+
+    <div class="panama-section">
+      <div class="panama-header">
+        <span>🇵🇦 Potencial Panamá</span>
+        <span class="panama-score" style="color:#c62828">🔴 65/100 — BAJO</span>
+      </div>
+      <div class="score-bar-wrap"><div class="score-bar-fill" style="width:65%;background:#c62828"></div></div>
+      <div class="panama-description">
+        <span class="desc-icon">💡</span>
+        <span class="desc-text">Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (12,531 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Alta penetración de smartphones. Accesorios con diseño e identidad visual se diferencian fácilmente de los genéricos locales.</span>
+      </div>
+    </div>
+    <a class="view-btn" href="https://www.amazon.com/SPIDERCASE-Protection-Translucent-Shockproof-Anti-Fingerprint/dp/B0H5C719C8/ref=zg_bsnr_g_wireless_d_sccl_30/135-0253534-5189838" target="_blank" rel="noopener">Ver en Amazon →</a>
+  </div>
+</div>
+</div>
+
+<div class="footer">
+  Generado automáticamente · Amazon USA New Releases · Wednesday 16 Dec 2026
+</div>
+
+<script>
+  function applyFilter(cat) {
+    // Filter bar buttons
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.classList.toggle('active', b.getAttribute('data-cat') === cat);
+    });
+    // Summary cards — hide the ones NOT selected (show all when "all")
+    document.querySelectorAll('.summary-card').forEach(c => {
+      const match = cat === 'all' || c.getAttribute('data-cat') === cat;
+      c.style.display = match ? '' : 'none';
+      c.classList.toggle('active-filter', cat !== 'all' && match);
+    });
+    // Top 5 section — hide when filtering a category (mixed results confuse)
+    var top5 = document.getElementById('top5-section');
+    if (top5) top5.style.display = cat === 'all' ? '' : 'none';
+    // Product cards — show only selected category
+    document.querySelectorAll('#products-grid .product-card').forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.category === cat) ? '' : 'none';
+    });
+  }
+
+  function filterCat(btn, cat) { applyFilter(cat); }
+  function filterByCat(cat) { applyFilter(cat); }
+</script>
+</body>
+</html>
