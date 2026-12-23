@@ -1,0 +1,550 @@
+{
+  "belleza": [],
+  "viaje": [],
+  "hogar": [],
+  "mascotas": [],
+  "fitness": [
+    {
+      "rank": 1,
+      "asin": "B0HHB2J95F",
+      "title": "Hand Warmers - Up to 11 Hours of Heat, Super Long Lasting - Easy, All Natural - Air Activated, for Body, Hands & Toes - ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61yfPul3eTL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.99",
+      "rating": 4.5,
+      "reviews": 5268,
+      "url": "https://www.amazon.com/Sport-Temp-Rechargeable-Electric-Long-Lasting/dp/B0HHB2J95F/ref=zg_bsnr_g_sporting-goods_d_sccl_1/134-8960169-3473824",
+      "monthly_sales_est": 6000,
+      "panama": {
+        "score": 94,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~6,000 ventas/mes en Amazon USA. Producto muy competido en USA (5,268 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 2,
+      "asin": "B0HKCHDPQR",
+      "title": "Lerat 2 Pack Hand Warmers Rechargeable, Portable Electric Hand Warmers Reusable, Portable Pocket Heater, Gifts for Men W",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61LiYKxIHEL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.6,
+      "reviews": 2134,
+      "url": "https://www.amazon.com/Lerat-Rechargeable-Portable-Electric-Accessories/dp/B0HKCHDPQR/ref=zg_bsnr_g_sporting-goods_d_sccl_2/134-8960169-3473824",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 82,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Producto muy competido en USA (2,134 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 3,
+      "asin": "B0H9Z71PJK",
+      "title": "NBA 2K27 - PlayStation 5",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81uApUmA8RL._AC_UL300_SR300,200_.jpg",
+      "price": "$29.95",
+      "rating": 4.8,
+      "reviews": 2,
+      "url": "https://www.amazon.com/NBA-2K27-PlayStation-5/dp/B0H9Z71PJK/ref=zg_bsnr_g_sporting-goods_d_sccl_3/134-8960169-3473824",
+      "monthly_sales_est": 3500,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~3,500 ventas/mes en Amazon USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 4,
+      "asin": "B0HFZKWVWB",
+      "title": "Bearwind Electric Hand Warmers Rechargeable 2 Pack，Floral Art Design Magnetic Hand Warmers，0.1S Safe＆Fast Heating Cute P",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71thTDMX5VL._AC_UL300_SR300,200_.jpg",
+      "price": "$18.99",
+      "rating": 4.6,
+      "reviews": 434,
+      "url": "https://www.amazon.com/Bearwind-Rechargeable-Pack%EF%BC%8CFloral-Warmers%EF%BC%8C0-1S-Warmers%EF%BC%8CGifts/dp/B0HFZKWVWB/ref=zg_bsnr_g_sporting-goods_d_sccl_4/134-8960169-3473824",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 100,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 5,
+      "asin": "B0HCPLFRPM",
+      "title": "Hydro Flask Micro Bottle - Insulated Mini Leak Proof Flask for Purse or Pocket in 6.7 Oz Gloss Ivory",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41gljtdR2NL._AC_UL300_SR300,200_.jpg",
+      "price": "$24.95",
+      "rating": 4.6,
+      "reviews": 3037,
+      "url": "https://www.amazon.com/Hydro-Flask-Micro-Bottle-Insulated/dp/B0HCPLFRPM/ref=zg_bsnr_g_sporting-goods_d_sccl_5/134-8960169-3473824",
+      "monthly_sales_est": 2200,
+      "panama": {
+        "score": 94,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Producto muy validado con ~2,200 ventas/mes en Amazon USA. Producto muy competido en USA (3,037 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 6,
+      "asin": "B0HH8ZQF64",
+      "title": "FBEE Rechargeable Hand Warmer, Ultra Thin Electric Hand Warmer with SafeWarm Temperature Control, Fast Heating Portable ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61zgbY1OYwL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.6,
+      "reviews": 383,
+      "url": "https://www.amazon.com/Rechargeable-Electric-SafeWarm-Temperature-Portable/dp/B0HH8ZQF64/ref=zg_bsnr_g_sporting-goods_d_sccl_6/134-8960169-3473824",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 7,
+      "asin": "B0HH8RYRJQ",
+      "title": "Fbee Rechargeable Hand Warmers 2 Pack with Keychain, Gifts for Christmas | Pocket-Size Design Fits Gloves, Smart Temp Co",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61I89Vi-WpL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.7,
+      "reviews": 598,
+      "url": "https://www.amazon.com/Fbee-Rechargeable-Keychain-Handwarmers-Pocket-Size/dp/B0HH8RYRJQ/ref=zg_bsnr_g_sporting-goods_d_sccl_7/134-8960169-3473824",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 82,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 8,
+      "asin": "B0HC41ZFB4",
+      "title": "YETI Rambler 18 oz Leakproof Bottle with Flip Chug Cap, Riverhead Green, Riverhead Green",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71OEOxCKoeL._AC_UL300_SR300,200_.jpg",
+      "price": "$25.90",
+      "rating": 4.6,
+      "reviews": 619,
+      "url": "https://www.amazon.com/YETI-Rambler-Leakproof-Bottle-Riverhead/dp/B0HC41ZFB4/ref=zg_bsnr_g_sporting-goods_d_sccl_8/134-8960169-3473824",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 94,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 9,
+      "asin": "B0HD62VT14",
+      "title": "Rechargeable Hand Warmers 2 Pack, LED Display, Long-Lasting Warmth | 4 Heat Levels, 2s Fast Heating, Electric Reusable H",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71Jl9TDBW1L._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.7,
+      "reviews": 260,
+      "url": "https://www.amazon.com/Rechargeable-Long-Lasting-Electric-Reusable-Handwarmer/dp/B0HD62VT14/ref=zg_bsnr_g_sporting-goods_d_sccl_9/134-8960169-3473824",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 10,
+      "asin": "B0HHHHG1SP",
+      "title": "Ultra Slim Rechargeable Hand Warmers with Smart Temp Control | NTC Safety Control, Up to 7H Heating, Ultra Lightweight, ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71q2f6TO8AL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.8,
+      "reviews": 621,
+      "url": "https://www.amazon.com/Rechargeable-Warmers-Lightweight-Pocket-Size-Christmas/dp/B0HHHHG1SP/ref=zg_bsnr_g_sporting-goods_d_sccl_10/134-8960169-3473824",
+      "monthly_sales_est": 1400,
+      "panama": {
+        "score": 82,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~1,400 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 11,
+      "asin": "B0HF4WMJ8S",
+      "title": "Hand Warmers Rechargeable 2 Pack with Finger Ring, Gifts for Men Women | Pocket Size Fit Glove, 3 Levels Fast Heating, S",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71TdCbcjwKL._AC_UL300_SR300,200_.jpg",
+      "price": "$17.99",
+      "rating": 4.6,
+      "reviews": 249,
+      "url": "https://www.amazon.com/Rechargeable-SafeWarm-Electric-Handwarmers-Stocking/dp/B0HF4WMJ8S/ref=zg_bsnr_g_sporting-goods_d_sccl_11/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 12,
+      "asin": "B0HG61DKC8",
+      "title": "Google Fitbit Edge - Activity Tracker - Black/Obsidian - Small & Large Band | Advanced fitness tracker, health coach, sl",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61p9Xvn5PJL._AC_UL300_SR300,200_.jpg",
+      "price": "$149.00",
+      "rating": 4.2,
+      "reviews": 296,
+      "url": "https://www.amazon.com/Google-Fitbit-Edge-glanceable-quick-charging/dp/B0HG61DKC8/ref=zg_bsnr_g_sporting-goods_d_sccl_12/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 79,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($149). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 13,
+      "asin": "B0HHJ31397",
+      "title": "MrsRose Ultra Thin Rechargeable Hand Warmers 2 Pack with Carabiner Ring | Electric Hand Warmers, NTC Safety Control, 3 H",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71vGmJRRoKL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.99",
+      "rating": 4.6,
+      "reviews": 690,
+      "url": "https://www.amazon.com/Rechargeable-Carabiner-Electric-Lightweight-Christmas/dp/B0HHJ31397/ref=zg_bsnr_g_sporting-goods_d_sccl_13/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 94,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 14,
+      "asin": "B0HHJYF7SS",
+      "title": "Owala Coke Tumbler Stainless Steel Water Bottle 24 oz Diet Coke | 2-in-1 Sip-or-Swig Lid | Splash-Resistant | Cup Holder",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61p3mm8Vs6L._AC_UL300_SR300,200_.jpg",
+      "price": "$34.99",
+      "rating": 4.9,
+      "reviews": 188,
+      "url": "https://www.amazon.com/Owala-Stainless-Splash-Resistant-Removable-Triple-Wall/dp/B0HHJYF7SS/ref=zg_bsnr_g_sporting-goods_d_sccl_14/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 97,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 15,
+      "asin": "B0HP6BDJGX",
+      "title": "GLYLF Vibration Plate Exercise Machine for Full Body Lymphatic Drainage | 130 Levels Bluetooth Shake Plate with Resistan",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71HaXZPf02L._AC_UL300_SR300,200_.jpg",
+      "price": "$69.99",
+      "rating": 4.6,
+      "reviews": 3027,
+      "url": "https://www.amazon.com/GLYLF-Vibration-Lymphatic-Bluetooth-Resistance/dp/B0HP6BDJGX/ref=zg_bsnr_g_sporting-goods_d_sccl_15/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Producto muy competido en USA (3,027 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio elevado ($70). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 16,
+      "asin": "B0HBQPB7XF",
+      "title": "Hand Warmers Rechargeable 2 Pack Electric Portable Pocket Hand Warmer Gifts | AI Smart Chip Reusable Hand-Warmer 3000mAh",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71+VyBDb5vL._AC_UL300_SR300,200_.jpg",
+      "price": "$26.99",
+      "rating": 4.4,
+      "reviews": 325,
+      "url": "https://www.amazon.com/Rechargeable-Electric-Portable-Hand-Warmer-Christmas/dp/B0HBQPB7XF/ref=zg_bsnr_g_sporting-goods_d_sccl_16/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 93,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 17,
+      "asin": "B0HH8Z14J7",
+      "title": "Rechargeable Hand Warmers with Clip-on Ring, Ergonomic Puffer Design | SafeWarm Tech,125F Max Heat, 3 Levels, Slim 0.62 ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71kJdFRmKmL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.99",
+      "rating": 4.7,
+      "reviews": 376,
+      "url": "https://www.amazon.com/Rechargeable-ultra-slim-charging-Christmas-Stocking/dp/B0HH8Z14J7/ref=zg_bsnr_g_sporting-goods_d_sccl_17/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 18,
+      "asin": "B0HCC5CB5Z",
+      "title": "Rechargeable Hand Warmers 2 Pack, 2-in-1 Electric Pocket Handwarmer | 6000mAh, LED Display, 5-Level Fast Heating, Portab",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/814+ZfmjYUL._AC_UL300_SR300,200_.jpg",
+      "price": "$22.79",
+      "rating": 4.8,
+      "reviews": 186,
+      "url": "https://www.amazon.com/Rechargeable-Electric-Handwarmers-Portable-Stocking/dp/B0HCC5CB5Z/ref=zg_bsnr_g_sporting-goods_d_sccl_18/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 19,
+      "asin": "B0HF4HVN65",
+      "title": "Ripom Hand Warmers Rechargeable, Digital Display,3 Heat Settings | 3200mAh Each, 3 Heat Settings, 104–122°F, 4–8 Hours, ",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81JdWUrsVXL._AC_UL300_SR300,200_.jpg",
+      "price": "$13.49",
+      "rating": 4.8,
+      "reviews": 57,
+      "url": "https://www.amazon.com/Ripom-Rechargeable-Settings-104-122%C2%B0F-Temperature/dp/B0HF4HVN65/ref=zg_bsnr_g_sporting-goods_d_sccl_19/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 86,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 20,
+      "asin": "B0HS6F9NR5",
+      "title": "2026 Topps Stadium Club Football (NFL) - Factory Sealed - Value Box",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71foabFI+2L._AC_UL300_SR300,200_.jpg",
+      "price": "",
+      "rating": 0.0,
+      "reviews": 0,
+      "url": "https://www.amazon.com/2026-Topps-Stadium-Club-Football/dp/B0HS6F9NR5/ref=zg_bsnr_g_sporting-goods_d_sccl_20/134-8960169-3473824",
+      "monthly_sales_est": 850,
+      "panama": {
+        "score": 80,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Buen volumen con ~850 ventas/mes — señal de demanda real y sostenida. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 21,
+      "asin": "B0HG23PM6N",
+      "title": "2026-27 Topps NBA Flagship Basketball - Factory Sealed - Mega Box",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/8149M0XcIfL._AC_UL300_SR300,200_.jpg",
+      "price": "$59.97",
+      "rating": 4.4,
+      "reviews": 51,
+      "url": "https://www.amazon.com/2026-27-Topps-NBA-Flagship-Basketball/dp/B0HG23PM6N/ref=zg_bsnr_g_sporting-goods_d_sccl_21/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 88,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio elevado ($60). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 22,
+      "asin": "B0HJBPCD81",
+      "title": "Magnetic Rechargeable Hand Warmers Built-in Loop, Palm-sized, 2-Pack | Portable Electric Handwarmers, Instant Heat, Smar",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71nrCE2qGvL._AC_UL300_SR300,200_.jpg",
+      "price": "$14.99",
+      "rating": 4.6,
+      "reviews": 342,
+      "url": "https://www.amazon.com/BringSpark-Rechargeable-Handwarmers-Auto-Stepdown-Christmas/dp/B0HJBPCD81/ref=zg_bsnr_g_sporting-goods_d_sccl_22/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 83,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 23,
+      "asin": "B0HJ9V4HJQ",
+      "title": "STANLEY Flowstate Spring Bottle, 20 oz, Rouge Bows | Leakproof Water Bottle with Carry Strap & Flip-Top Locking Lid | In",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51cGyV30SgL._AC_UL300_SR300,200_.jpg",
+      "price": "$30.00",
+      "rating": 4.4,
+      "reviews": 1424,
+      "url": "https://www.amazon.com/STANLEY-Flowstate-Leakproof-Insulated-Stainless/dp/B0HJ9V4HJQ/ref=zg_bsnr_g_sporting-goods_d_sccl_23/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 90,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 24,
+      "asin": "B0H7W1Z2JQ",
+      "title": "Headlamp Rechargeable 2P, 230° LED Head Lamp for Adults with Motion Sensor | 7Mode Head Lights for Forehead, 500lm Brigh",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71S+YIqYTaL._AC_UL300_SR300,200_.jpg",
+      "price": "$19.97",
+      "rating": 4.6,
+      "reviews": 331,
+      "url": "https://www.amazon.com/Headlamp-Rechargeable-Forehead-Flashlight-Headband/dp/B0H7W1Z2JQ/ref=zg_bsnr_g_sporting-goods_d_sccl_24/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 95,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio accesible para clase media panameña — compra impulsiva viable en redes. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 25,
+      "asin": "B0HHDQP38V",
+      "title": "OLIGHT ArkTac Ultra Tactical EDC Flashlight Rechargeable,Pocket Light Black | Green Beam, White LED, Red,UV Light, OAL 2",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71yfHercNZL._AC_UL300_SR300,200_.jpg",
+      "price": "$159.99",
+      "rating": 4.7,
+      "reviews": 183,
+      "url": "https://www.amazon.com/OLIGHT-ArkTac-Ultra-Flashlight-Rechargeable/dp/B0HHDQP38V/ref=zg_bsnr_g_sporting-goods_d_sccl_25/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 79,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio elevado ($160). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 26,
+      "asin": "B0HM36T7RC",
+      "title": "2026 Smart Ring Health Tracker for Daily Health Monitoring, Sleep & Exercise Accurate Tracking, IP68 Waterproof, iOS/And",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71wNZhtxyhL._AC_UL300_SR300,200_.jpg",
+      "price": "$44.09",
+      "rating": 4.6,
+      "reviews": 1298,
+      "url": "https://www.amazon.com/Monitoring-Exercise-Waterproof-Compatible-Subscription/dp/B0HM36T7RC/ref=zg_bsnr_g_sporting-goods_d_sccl_26/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 88,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 27,
+      "asin": "B0HTFJHC54",
+      "title": "Walking Pad Treadmill for Home - Under Desk Treadmills Portable Mini Compact Walk Pads for Small Spaces Office Indoor Ap",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71gosGcrfeL._AC_UL300_SR300,200_.jpg",
+      "price": "$99.98",
+      "rating": 4.8,
+      "reviews": 558,
+      "url": "https://www.amazon.com/Walking-Pad-Treadmill-Home-Lightweight/dp/B0HTFJHC54/ref=zg_bsnr_g_sporting-goods_d_sccl_27/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 76,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Mercado validado con competencia moderada. Diferenciación en diseño o packaging puede marcar la diferencia. Precio elevado ($100). Segmento premium — mercado más reducido pero con mayor margen. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 28,
+      "asin": "B0HRJ5VGGC",
+      "title": "Rechargeable Hand Warmers, Portable Electric Hand Warmer 2 Pack | Graphene Heating, 5 Adjustable Levels, Digital Display",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61tRMhg8E1L._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.2,
+      "reviews": 90,
+      "url": "https://www.amazon.com/Rechargeable-Portable-Electric-Graphene-Adjustable/dp/B0HRJ5VGGC/ref=zg_bsnr_g_sporting-goods_d_sccl_28/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 84,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Muy pocas reseñas indica mercado poco saturado — gran oportunidad de ser primero en Panamá. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 29,
+      "asin": "B0HCM17QKB",
+      "title": "2 in 1 Electric Hand Warmers Rechargeable Quick Heating Portable Reusable | Magnetic Turtle Shell Shape LED Display with",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/617ZOcOFmvL._AC_UL300_SR300,200_.jpg",
+      "price": "$9.99",
+      "rating": 4.4,
+      "reviews": 376,
+      "url": "https://www.amazon.com/Electric-Rechargeable-Portable-Reusable-Magnetic/dp/B0HCM17QKB/ref=zg_bsnr_g_sporting-goods_d_sccl_29/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 81,
+        "level": "MEDIO",
+        "emoji": "🟡",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Competencia media en USA. En Panamá hay espacio para posicionarse con buen branding local. Precio muy bajo — ideal para primer pedido impulsivo online sin fricción. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    },
+    {
+      "rank": 30,
+      "asin": "B0H78CV952",
+      "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 40 oz, Black Interfusion | Built-In Straw & Handle | Cupholder Compatible fo",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61UxWqXlrXL._AC_UL300_SR300,200_.jpg",
+      "price": "$45.00",
+      "rating": 4.7,
+      "reviews": 23392,
+      "url": "https://www.amazon.com/STANLEY-Flipstraw-Interfusion-Cupholder-Compatible/dp/B0H78CV952/ref=zg_bsnr_g_sporting-goods_d_sccl_30/134-8960169-3473824",
+      "monthly_sales_est": 550,
+      "panama": {
+        "score": 85,
+        "level": "ALTO",
+        "emoji": "🟢",
+        "notes": "Cultura de gym muy fuerte en Panamá. Videos de demostración convierten bien.",
+        "description": "Volumen moderado de ~550 ventas/mes en USA. Producto muy competido en USA (23,392 reseñas). En Panamá el mercado es más pequeño y hay más espacio. Precio medio, requiere buena presentación y construir confianza de marca desde el inicio. Cultura de gym muy arraigada en PtyCity. Productos de fitness con demos en video generan alta conversión en redes."
+      }
+    }
+  ],
+  "bebe": [],
+  "tech": []
+}
